@@ -1,0 +1,92 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+/// Represents a college participating in the ACPC admission process.
+model College {
+  id       Int      @id @default(autoincrement())
+  name     String   @unique
+  location String
+  branches Branch[]
+
+  @@map("colleges")
+}
+
+/// Represents a branch (department/programme) offered by a college.
+model Branch {
+  id        Int      @id @default(autoincrement())
+  name      String
+  collegeId Int      @map("college_id")
+  college   College  @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+  cutoffs   Cutoff[]
+
+  @@unique([collegeId, name])
+  @@map("branches")
+}
+
+/// Stores historical closing‑rank cutoff data for a branch.
+model Cutoff {
+  id               Int               @id @default(autoincrement())
+  year             Int
+  category         AdmissionCategory
+  closingMeritRank Int               @map("closing_merit_rank")
+  branchId         Int               @map("branch_id")
+  branch           Branch            @relation(fields: [branchId], references: [id], onDelete: Cascade)
+
+  @@unique([branchId, year, category])
+  @@map("cutoffs")
+}
+
+/// Maps raw exam marks to a percentile, per exam type.
+model PercentileMapping {
+  id         Int      @id @default(autoincrement())
+  exam       ExamType
+  marks      Float
+  percentile Float
+
+  @@unique([exam, marks])
+  @@map("percentile_mappings")
+}
+
+/// Maps a composite percentile to an ACPC merit rank.
+/// (Will be seeded once rank-vs-percentile data is available.)
+model RankMapping {
+  id         Int   @id @default(autoincrement())
+  percentile Float @unique
+  rank       Int
+
+  @@map("rank_mappings")
+}
+
+model CollegeCutoff {
+  id          Int      @id @default(autoincrement())
+  institute   String
+  branch      String
+  category    String
+  quota       String?
+  type        String?
+  closingRank Float
+  year        String   @default("2025-26")
+  round       Int      @default(3)
+  vacantSeats Int?
+
+  @@map("college_cutoffs")
+}
+
+/// Admission category enum used in ACPC counselling.
+enum AdmissionCategory {
+  OPEN
+  SEBC
+  SC
+  ST
+}
+
+/// Exam type for percentile lookup.
+enum ExamType {
+  BOARD
+  GUJCET
+}

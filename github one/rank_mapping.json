@@ -1,0 +1,7814 @@
+[
+  {
+    "rank": 13,
+    "percentile": 99.92347057
+  },
+  {
+    "rank": 19,
+    "percentile": 99.89970156
+  },
+  {
+    "rank": 39,
+    "percentile": 99.82722807
+  },
+  {
+    "rank": 54,
+    "percentile": 99.7645075
+  },
+  {
+    "rank": 71,
+    "percentile": 99.70886999
+  },
+  {
+    "rank": 85,
+    "percentile": 99.65717346
+  },
+  {
+    "rank": 91,
+    "percentile": 99.63843699
+  },
+  {
+    "rank": 107,
+    "percentile": 99.58664818
+  },
+  {
+    "rank": 111,
+    "percentile": 99.58285696
+  },
+  {
+    "rank": 139,
+    "percentile": 99.46170141
+  },
+  {
+    "rank": 149,
+    "percentile": 99.44188366
+  },
+  {
+    "rank": 162,
+    "percentile": 99.39529956
+  },
+  {
+    "rank": 169,
+    "percentile": 99.37525929
+  },
+  {
+    "rank": 184,
+    "percentile": 99.33432735
+  },
+  {
+    "rank": 188,
+    "percentile": 99.31558086
+  },
+  {
+    "rank": 215,
+    "percentile": 99.23378397
+  },
+  {
+    "rank": 223,
+    "percentile": 99.21017474
+  },
+  {
+    "rank": 253,
+    "percentile": 99.12634763
+  },
+  {
+    "rank": 262,
+    "percentile": 99.10568299
+  },
+  {
+    "rank": 265,
+    "percentile": 99.10227144
+  },
+  {
+    "rank": 274,
+    "percentile": 99.06698376
+  },
+  {
+    "rank": 279,
+    "percentile": 99.05313007
+  },
+  {
+    "rank": 292,
+    "percentile": 99.01791226
+  },
+  {
+    "rank": 303,
+    "percentile": 98.99063177
+  },
+  {
+    "rank": 351,
+    "percentile": 98.87456387
+  },
+  {
+    "rank": 357,
+    "percentile": 98.85660654
+  },
+  {
+    "rank": 359,
+    "percentile": 98.85108462
+  },
+  {
+    "rank": 379,
+    "percentile": 98.80531235
+  },
+  {
+    "rank": 381,
+    "percentile": 98.80531235
+  },
+  {
+    "rank": 399,
+    "percentile": 98.76047661
+  },
+  {
+    "rank": 445,
+    "percentile": 98.61472309
+  },
+  {
+    "rank": 467,
+    "percentile": 98.56988735
+  },
+  {
+    "rank": 478,
+    "percentile": 98.53305379
+  },
+  {
+    "rank": 585,
+    "percentile": 98.26161181
+  },
+  {
+    "rank": 613,
+    "percentile": 98.19766707
+  },
+  {
+    "rank": 646,
+    "percentile": 98.13329332
+  },
+  {
+    "rank": 660,
+    "percentile": 98.05290254
+  },
+  {
+    "rank": 704,
+    "percentile": 97.92448964
+  },
+  {
+    "rank": 707,
+    "percentile": 97.92335036
+  },
+  {
+    "rank": 789,
+    "percentile": 97.71809534
+  },
+  {
+    "rank": 833,
+    "percentile": 97.61204822
+  },
+  {
+    "rank": 837,
+    "percentile": 97.59736982
+  },
+  {
+    "rank": 842,
+    "percentile": 97.59416025
+  },
+  {
+    "rank": 845,
+    "percentile": 97.57923054
+  },
+  {
+    "rank": 855,
+    "percentile": 97.5675745
+  },
+  {
+    "rank": 875,
+    "percentile": 97.5088619
+  },
+  {
+    "rank": 876,
+    "percentile": 97.50841048
+  },
+  {
+    "rank": 909,
+    "percentile": 97.42474816
+  },
+  {
+    "rank": 919,
+    "percentile": 97.41407085
+  },
+  {
+    "rank": 968,
+    "percentile": 97.28598702
+  },
+  {
+    "rank": 979,
+    "percentile": 97.26659164
+  },
+  {
+    "rank": 997,
+    "percentile": 97.21101849
+  },
+  {
+    "rank": 1024,
+    "percentile": 97.13284904
+  },
+  {
+    "rank": 1075,
+    "percentile": 97.02620923
+  },
+  {
+    "rank": 1077,
+    "percentile": 97.02620923
+  },
+  {
+    "rank": 1086,
+    "percentile": 96.99212017
+  },
+  {
+    "rank": 1087,
+    "percentile": 96.99103387
+  },
+  {
+    "rank": 1091,
+    "percentile": 96.97435317
+  },
+  {
+    "rank": 1128,
+    "percentile": 96.87981318
+  },
+  {
+    "rank": 1177,
+    "percentile": 96.7567574
+  },
+  {
+    "rank": 1188,
+    "percentile": 96.73176208
+  },
+  {
+    "rank": 1204,
+    "percentile": 96.70571554
+  },
+  {
+    "rank": 1220,
+    "percentile": 96.65984596
+  },
+  {
+    "rank": 1227,
+    "percentile": 96.65572491
+  },
+  {
+    "rank": 1237,
+    "percentile": 96.63073936
+  },
+  {
+    "rank": 1271,
+    "percentile": 96.52568735
+  },
+  {
+    "rank": 1291,
+    "percentile": 96.47249556
+  },
+  {
+    "rank": 1292,
+    "percentile": 96.47249556
+  },
+  {
+    "rank": 1302,
+    "percentile": 96.45239755
+  },
+  {
+    "rank": 1353,
+    "percentile": 96.36469219
+  },
+  {
+    "rank": 1361,
+    "percentile": 96.33358729
+  },
+  {
+    "rank": 1381,
+    "percentile": 96.2943441
+  },
+  {
+    "rank": 1382,
+    "percentile": 96.29240616
+  },
+  {
+    "rank": 1418,
+    "percentile": 96.18602131
+  },
+  {
+    "rank": 1428,
+    "percentile": 96.16703439
+  },
+  {
+    "rank": 1465,
+    "percentile": 96.10063042
+  },
+  {
+    "rank": 1477,
+    "percentile": 96.05602671
+  },
+  {
+    "rank": 1480,
+    "percentile": 96.0486167
+  },
+  {
+    "rank": 1521,
+    "percentile": 95.96009163
+  },
+  {
+    "rank": 1631,
+    "percentile": 95.74814113
+  },
+  {
+    "rank": 1637,
+    "percentile": 95.74203154
+  },
+  {
+    "rank": 1643,
+    "percentile": 95.72367763
+  },
+  {
+    "rank": 1717,
+    "percentile": 95.57689078
+  },
+  {
+    "rank": 1735,
+    "percentile": 95.52591778
+  },
+  {
+    "rank": 1756,
+    "percentile": 95.49038804
+  },
+  {
+    "rank": 1770,
+    "percentile": 95.43616191
+  },
+  {
+    "rank": 1786,
+    "percentile": 95.38645791
+  },
+  {
+    "rank": 1833,
+    "percentile": 95.28258627
+  },
+  {
+    "rank": 1839,
+    "percentile": 95.28008757
+  },
+  {
+    "rank": 1891,
+    "percentile": 95.15406953
+  },
+  {
+    "rank": 1893,
+    "percentile": 95.15151726
+  },
+  {
+    "rank": 1917,
+    "percentile": 95.09513857
+  },
+  {
+    "rank": 1924,
+    "percentile": 95.06658593
+  },
+  {
+    "rank": 1925,
+    "percentile": 95.06658593
+  },
+  {
+    "rank": 1934,
+    "percentile": 95.04978579
+  },
+  {
+    "rank": 1945,
+    "percentile": 95.03727837
+  },
+  {
+    "rank": 1972,
+    "percentile": 94.95684463
+  },
+  {
+    "rank": 1983,
+    "percentile": 94.93953483
+  },
+  {
+    "rank": 1988,
+    "percentile": 94.93208976
+  },
+  {
+    "rank": 2001,
+    "percentile": 94.87928537
+  },
+  {
+    "rank": 2011,
+    "percentile": 94.8697908
+  },
+  {
+    "rank": 2031,
+    "percentile": 94.81418635
+  },
+  {
+    "rank": 2100,
+    "percentile": 94.68606207
+  },
+  {
+    "rank": 2120,
+    "percentile": 94.63025238
+  },
+  {
+    "rank": 2121,
+    "percentile": 94.6293082
+  },
+  {
+    "rank": 2143,
+    "percentile": 94.58743234
+  },
+  {
+    "rank": 2147,
+    "percentile": 94.57306875
+  },
+  {
+    "rank": 2181,
+    "percentile": 94.47800823
+  },
+  {
+    "rank": 2186,
+    "percentile": 94.47507314
+  },
+  {
+    "rank": 2192,
+    "percentile": 94.46403594
+  },
+  {
+    "rank": 2202,
+    "percentile": 94.45373143
+  },
+  {
+    "rank": 2237,
+    "percentile": 94.36800068
+  },
+  {
+    "rank": 2262,
+    "percentile": 94.31568506
+  },
+  {
+    "rank": 2357,
+    "percentile": 94.09014771
+  },
+  {
+    "rank": 2359,
+    "percentile": 94.07029175
+  },
+  {
+    "rank": 2371,
+    "percentile": 94.05788529
+  },
+  {
+    "rank": 2373,
+    "percentile": 94.05388894
+  },
+  {
+    "rank": 2377,
+    "percentile": 94.04321349
+  },
+  {
+    "rank": 2428,
+    "percentile": 93.93620267
+  },
+  {
+    "rank": 2433,
+    "percentile": 93.93042317
+  },
+  {
+    "rank": 2450,
+    "percentile": 93.89389755
+  },
+  {
+    "rank": 2467,
+    "percentile": 93.83348381
+  },
+  {
+    "rank": 2491,
+    "percentile": 93.78467491
+  },
+  {
+    "rank": 2513,
+    "percentile": 93.73871831
+  },
+  {
+    "rank": 2518,
+    "percentile": 93.7219
+  },
+  {
+    "rank": 2519,
+    "percentile": 93.71802074
+  },
+  {
+    "rank": 2547,
+    "percentile": 93.65875866
+  },
+  {
+    "rank": 2567,
+    "percentile": 93.6210666
+  },
+  {
+    "rank": 2609,
+    "percentile": 93.51324167
+  },
+  {
+    "rank": 2617,
+    "percentile": 93.47255517
+  },
+  {
+    "rank": 2657,
+    "percentile": 93.3992332
+  },
+  {
+    "rank": 2681,
+    "percentile": 93.35070302
+  },
+  {
+    "rank": 2711,
+    "percentile": 93.28569541
+  },
+  {
+    "rank": 2720,
+    "percentile": 93.26284001
+  },
+  {
+    "rank": 2751,
+    "percentile": 93.19233137
+  },
+  {
+    "rank": 2762,
+    "percentile": 93.17543817
+  },
+  {
+    "rank": 2772,
+    "percentile": 93.15333762
+  },
+  {
+    "rank": 2802,
+    "percentile": 93.09500384
+  },
+  {
+    "rank": 2803,
+    "percentile": 93.08883176
+  },
+  {
+    "rank": 2805,
+    "percentile": 93.08785023
+  },
+  {
+    "rank": 2816,
+    "percentile": 93.05054675
+  },
+  {
+    "rank": 2902,
+    "percentile": 92.86067277
+  },
+  {
+    "rank": 2918,
+    "percentile": 92.81349651
+  },
+  {
+    "rank": 2950,
+    "percentile": 92.74571835
+  },
+  {
+    "rank": 2962,
+    "percentile": 92.71186208
+  },
+  {
+    "rank": 2969,
+    "percentile": 92.70365163
+  },
+  {
+    "rank": 3200,
+    "percentile": 92.22865892
+  },
+  {
+    "rank": 3204,
+    "percentile": 92.21705484
+  },
+  {
+    "rank": 3210,
+    "percentile": 92.20767021
+  },
+  {
+    "rank": 3220,
+    "percentile": 92.18953391
+  },
+  {
+    "rank": 3231,
+    "percentile": 92.17082614
+  },
+  {
+    "rank": 3260,
+    "percentile": 92.1028004
+  },
+  {
+    "rank": 3271,
+    "percentile": 92.07899845
+  },
+  {
+    "rank": 3278,
+    "percentile": 92.05834723
+  },
+  {
+    "rank": 3341,
+    "percentile": 91.89368455
+  },
+  {
+    "rank": 3352,
+    "percentile": 91.86406141
+  },
+  {
+    "rank": 3353,
+    "percentile": 91.86406141
+  },
+  {
+    "rank": 3421,
+    "percentile": 91.70079983
+  },
+  {
+    "rank": 3428,
+    "percentile": 91.67872246
+  },
+  {
+    "rank": 3434,
+    "percentile": 91.67147172
+  },
+  {
+    "rank": 3447,
+    "percentile": 91.64380052
+  },
+  {
+    "rank": 3479,
+    "percentile": 91.54999899
+  },
+  {
+    "rank": 3512,
+    "percentile": 91.50691924
+  },
+  {
+    "rank": 3514,
+    "percentile": 91.50489403
+  },
+  {
+    "rank": 3550,
+    "percentile": 91.4288021
+  },
+  {
+    "rank": 3554,
+    "percentile": 91.41543667
+  },
+  {
+    "rank": 3619,
+    "percentile": 91.26325322
+  },
+  {
+    "rank": 3734,
+    "percentile": 91.02788069
+  },
+  {
+    "rank": 3754,
+    "percentile": 90.97848488
+  },
+  {
+    "rank": 3760,
+    "percentile": 90.97176247
+  },
+  {
+    "rank": 3785,
+    "percentile": 90.9215298
+  },
+  {
+    "rank": 3788,
+    "percentile": 90.91703806
+  },
+  {
+    "rank": 3811,
+    "percentile": 90.85628937
+  },
+  {
+    "rank": 3843,
+    "percentile": 90.79824937
+  },
+  {
+    "rank": 3845,
+    "percentile": 90.79824937
+  },
+  {
+    "rank": 3886,
+    "percentile": 90.73535585
+  },
+  {
+    "rank": 3937,
+    "percentile": 90.62197998
+  },
+  {
+    "rank": 3942,
+    "percentile": 90.61163326
+  },
+  {
+    "rank": 3974,
+    "percentile": 90.5548665
+  },
+  {
+    "rank": 4046,
+    "percentile": 90.391993
+  },
+  {
+    "rank": 4054,
+    "percentile": 90.38032764
+  },
+  {
+    "rank": 4077,
+    "percentile": 90.33772629
+  },
+  {
+    "rank": 4093,
+    "percentile": 90.30178895
+  },
+  {
+    "rank": 4136,
+    "percentile": 90.21449153
+  },
+  {
+    "rank": 4180,
+    "percentile": 90.12858327
+  },
+  {
+    "rank": 4189,
+    "percentile": 90.0997435
+  },
+  {
+    "rank": 4239,
+    "percentile": 90.0181873
+  },
+  {
+    "rank": 4249,
+    "percentile": 89.97468274
+  },
+  {
+    "rank": 4280,
+    "percentile": 89.92613258
+  },
+  {
+    "rank": 4304,
+    "percentile": 89.8784374
+  },
+  {
+    "rank": 4308,
+    "percentile": 89.87250126
+  },
+  {
+    "rank": 4335,
+    "percentile": 89.8097694
+  },
+  {
+    "rank": 4340,
+    "percentile": 89.80090658
+  },
+  {
+    "rank": 4363,
+    "percentile": 89.77607555
+  },
+  {
+    "rank": 4405,
+    "percentile": 89.68601888
+  },
+  {
+    "rank": 4424,
+    "percentile": 89.64167522
+  },
+  {
+    "rank": 4429,
+    "percentile": 89.63659615
+  },
+  {
+    "rank": 4471,
+    "percentile": 89.55624333
+  },
+  {
+    "rank": 4502,
+    "percentile": 89.50454918
+  },
+  {
+    "rank": 4504,
+    "percentile": 89.49691775
+  },
+  {
+    "rank": 4526,
+    "percentile": 89.4605559
+  },
+  {
+    "rank": 4533,
+    "percentile": 89.44684927
+  },
+  {
+    "rank": 4538,
+    "percentile": 89.42772871
+  },
+  {
+    "rank": 4559,
+    "percentile": 89.39689821
+  },
+  {
+    "rank": 4619,
+    "percentile": 89.27277361
+  },
+  {
+    "rank": 4636,
+    "percentile": 89.23677083
+  },
+  {
+    "rank": 4647,
+    "percentile": 89.2186587
+  },
+  {
+    "rank": 4651,
+    "percentile": 89.21776513
+  },
+  {
+    "rank": 4693,
+    "percentile": 89.13217497
+  },
+  {
+    "rank": 4737,
+    "percentile": 89.059621
+  },
+  {
+    "rank": 4795,
+    "percentile": 88.92991065
+  },
+  {
+    "rank": 4810,
+    "percentile": 88.91986474
+  },
+  {
+    "rank": 4819,
+    "percentile": 88.90115782
+  },
+  {
+    "rank": 4875,
+    "percentile": 88.78744794
+  },
+  {
+    "rank": 4904,
+    "percentile": 88.69421643
+  },
+  {
+    "rank": 4928,
+    "percentile": 88.63915768
+  },
+  {
+    "rank": 4935,
+    "percentile": 88.62220302
+  },
+  {
+    "rank": 4949,
+    "percentile": 88.57879131
+  },
+  {
+    "rank": 4967,
+    "percentile": 88.52029071
+  },
+  {
+    "rank": 4972,
+    "percentile": 88.51707876
+  },
+  {
+    "rank": 5076,
+    "percentile": 88.35164035
+  },
+  {
+    "rank": 5089,
+    "percentile": 88.3237743
+  },
+  {
+    "rank": 5106,
+    "percentile": 88.27848588
+  },
+  {
+    "rank": 5118,
+    "percentile": 88.25440409
+  },
+  {
+    "rank": 5121,
+    "percentile": 88.24357574
+  },
+  {
+    "rank": 5167,
+    "percentile": 88.15042386
+  },
+  {
+    "rank": 5188,
+    "percentile": 88.09299547
+  },
+  {
+    "rank": 5212,
+    "percentile": 88.03302133
+  },
+  {
+    "rank": 5223,
+    "percentile": 88.02309496
+  },
+  {
+    "rank": 5317,
+    "percentile": 87.85456084
+  },
+  {
+    "rank": 5330,
+    "percentile": 87.81951129
+  },
+  {
+    "rank": 5364,
+    "percentile": 87.7504137
+  },
+  {
+    "rank": 5371,
+    "percentile": 87.74140934
+  },
+  {
+    "rank": 5373,
+    "percentile": 87.74140934
+  },
+  {
+    "rank": 5390,
+    "percentile": 87.69602753
+  },
+  {
+    "rank": 5407,
+    "percentile": 87.64160528
+  },
+  {
+    "rank": 5438,
+    "percentile": 87.58831305
+  },
+  {
+    "rank": 5478,
+    "percentile": 87.50621926
+  },
+  {
+    "rank": 5512,
+    "percentile": 87.44756499
+  },
+  {
+    "rank": 5564,
+    "percentile": 87.35356962
+  },
+  {
+    "rank": 5581,
+    "percentile": 87.31828822
+  },
+  {
+    "rank": 5582,
+    "percentile": 87.31828822
+  },
+  {
+    "rank": 5583,
+    "percentile": 87.31793181
+  },
+  {
+    "rank": 5591,
+    "percentile": 87.30503308
+  },
+  {
+    "rank": 5609,
+    "percentile": 87.2419044
+  },
+  {
+    "rank": 5745,
+    "percentile": 86.96537392
+  },
+  {
+    "rank": 5747,
+    "percentile": 86.96537392
+  },
+  {
+    "rank": 5759,
+    "percentile": 86.93598124
+  },
+  {
+    "rank": 5796,
+    "percentile": 86.87742786
+  },
+  {
+    "rank": 5803,
+    "percentile": 86.84775566
+  },
+  {
+    "rank": 5810,
+    "percentile": 86.83740037
+  },
+  {
+    "rank": 5833,
+    "percentile": 86.79053756
+  },
+  {
+    "rank": 5858,
+    "percentile": 86.73898069
+  },
+  {
+    "rank": 5870,
+    "percentile": 86.72678475
+  },
+  {
+    "rank": 5879,
+    "percentile": 86.72360806
+  },
+  {
+    "rank": 5881,
+    "percentile": 86.72360806
+  },
+  {
+    "rank": 5903,
+    "percentile": 86.67935119
+  },
+  {
+    "rank": 5946,
+    "percentile": 86.56938514
+  },
+  {
+    "rank": 5967,
+    "percentile": 86.52288569
+  },
+  {
+    "rank": 5995,
+    "percentile": 86.44748246
+  },
+  {
+    "rank": 6005,
+    "percentile": 86.43141552
+  },
+  {
+    "rank": 6019,
+    "percentile": 86.40832384
+  },
+  {
+    "rank": 6121,
+    "percentile": 86.20107316
+  },
+  {
+    "rank": 6172,
+    "percentile": 86.11578572
+  },
+  {
+    "rank": 6241,
+    "percentile": 85.96778144
+  },
+  {
+    "rank": 6245,
+    "percentile": 85.96524318
+  },
+  {
+    "rank": 6282,
+    "percentile": 85.89401629
+  },
+  {
+    "rank": 6301,
+    "percentile": 85.85939931
+  },
+  {
+    "rank": 6305,
+    "percentile": 85.85466451
+  },
+  {
+    "rank": 6326,
+    "percentile": 85.80199876
+  },
+  {
+    "rank": 6352,
+    "percentile": 85.73363495
+  },
+  {
+    "rank": 6356,
+    "percentile": 85.71243222
+  },
+  {
+    "rank": 6358,
+    "percentile": 85.70920754
+  },
+  {
+    "rank": 6389,
+    "percentile": 85.65864375
+  },
+  {
+    "rank": 6412,
+    "percentile": 85.60598063
+  },
+  {
+    "rank": 6422,
+    "percentile": 85.58867618
+  },
+  {
+    "rank": 6427,
+    "percentile": 85.58396846
+  },
+  {
+    "rank": 6438,
+    "percentile": 85.57253273
+  },
+  {
+    "rank": 6492,
+    "percentile": 85.47144464
+  },
+  {
+    "rank": 6529,
+    "percentile": 85.39972422
+  },
+  {
+    "rank": 6545,
+    "percentile": 85.380071
+  },
+  {
+    "rank": 6547,
+    "percentile": 85.37557622
+  },
+  {
+    "rank": 6578,
+    "percentile": 85.30789203
+  },
+  {
+    "rank": 6582,
+    "percentile": 85.30332507
+  },
+  {
+    "rank": 6605,
+    "percentile": 85.22833675
+  },
+  {
+    "rank": 6616,
+    "percentile": 85.21116514
+  },
+  {
+    "rank": 6631,
+    "percentile": 85.19364762
+  },
+  {
+    "rank": 6635,
+    "percentile": 85.19016093
+  },
+  {
+    "rank": 6650,
+    "percentile": 85.15827656
+  },
+  {
+    "rank": 6669,
+    "percentile": 85.11032991
+  },
+  {
+    "rank": 6688,
+    "percentile": 85.09357671
+  },
+  {
+    "rank": 6695,
+    "percentile": 85.08406219
+  },
+  {
+    "rank": 6715,
+    "percentile": 85.03121705
+  },
+  {
+    "rank": 6719,
+    "percentile": 85.02648194
+  },
+  {
+    "rank": 6737,
+    "percentile": 85.00308993
+  },
+  {
+    "rank": 6823,
+    "percentile": 84.82963779
+  },
+  {
+    "rank": 6889,
+    "percentile": 84.72177142
+  },
+  {
+    "rank": 6927,
+    "percentile": 84.63324635
+  },
+  {
+    "rank": 6945,
+    "percentile": 84.61073454
+  },
+  {
+    "rank": 6999,
+    "percentile": 84.50332537
+  },
+  {
+    "rank": 7014,
+    "percentile": 84.46825265
+  },
+  {
+    "rank": 7102,
+    "percentile": 84.27411226
+  },
+  {
+    "rank": 7127,
+    "percentile": 84.21498747
+  },
+  {
+    "rank": 7145,
+    "percentile": 84.17565396
+  },
+  {
+    "rank": 7184,
+    "percentile": 84.09218673
+  },
+  {
+    "rank": 7202,
+    "percentile": 84.05943909
+  },
+  {
+    "rank": 7203,
+    "percentile": 84.05191913
+  },
+  {
+    "rank": 7209,
+    "percentile": 84.03932324
+  },
+  {
+    "rank": 7225,
+    "percentile": 84.02722571
+  },
+  {
+    "rank": 7254,
+    "percentile": 83.95502069
+  },
+  {
+    "rank": 7302,
+    "percentile": 83.86853374
+  },
+  {
+    "rank": 7308,
+    "percentile": 83.85199736
+  },
+  {
+    "rank": 7347,
+    "percentile": 83.76298888
+  },
+  {
+    "rank": 7416,
+    "percentile": 83.630495
+  },
+  {
+    "rank": 7431,
+    "percentile": 83.57954024
+  },
+  {
+    "rank": 7447,
+    "percentile": 83.55988991
+  },
+  {
+    "rank": 7500,
+    "percentile": 83.43804956
+  },
+  {
+    "rank": 7507,
+    "percentile": 83.42560895
+  },
+  {
+    "rank": 7538,
+    "percentile": 83.36251049
+  },
+  {
+    "rank": 7559,
+    "percentile": 83.30797885
+  },
+  {
+    "rank": 7590,
+    "percentile": 83.26701206
+  },
+  {
+    "rank": 7617,
+    "percentile": 83.21606673
+  },
+  {
+    "rank": 7640,
+    "percentile": 83.17883308
+  },
+  {
+    "rank": 7650,
+    "percentile": 83.14852076
+  },
+  {
+    "rank": 7655,
+    "percentile": 83.13724678
+  },
+  {
+    "rank": 7674,
+    "percentile": 83.10372883
+  },
+  {
+    "rank": 7705,
+    "percentile": 83.05333425
+  },
+  {
+    "rank": 7706,
+    "percentile": 83.05333425
+  },
+  {
+    "rank": 7736,
+    "percentile": 82.98102081
+  },
+  {
+    "rank": 7824,
+    "percentile": 82.79243654
+  },
+  {
+    "rank": 7851,
+    "percentile": 82.73377607
+  },
+  {
+    "rank": 7852,
+    "percentile": 82.71507755
+  },
+  {
+    "rank": 7864,
+    "percentile": 82.70688825
+  },
+  {
+    "rank": 7879,
+    "percentile": 82.69298515
+  },
+  {
+    "rank": 7884,
+    "percentile": 82.68642973
+  },
+  {
+    "rank": 7916,
+    "percentile": 82.60544993
+  },
+  {
+    "rank": 7918,
+    "percentile": 82.59793053
+  },
+  {
+    "rank": 7932,
+    "percentile": 82.56270339
+  },
+  {
+    "rank": 7957,
+    "percentile": 82.50904867
+  },
+  {
+    "rank": 7974,
+    "percentile": 82.48989823
+  },
+  {
+    "rank": 7984,
+    "percentile": 82.45039503
+  },
+  {
+    "rank": 8028,
+    "percentile": 82.33154296
+  },
+  {
+    "rank": 8047,
+    "percentile": 82.30719408
+  },
+  {
+    "rank": 8074,
+    "percentile": 82.26285041
+  },
+  {
+    "rank": 8101,
+    "percentile": 82.2182957
+  },
+  {
+    "rank": 8144,
+    "percentile": 82.12845604
+  },
+  {
+    "rank": 8183,
+    "percentile": 82.0351392
+  },
+  {
+    "rank": 8211,
+    "percentile": 81.98971935
+  },
+  {
+    "rank": 8217,
+    "percentile": 81.9755849
+  },
+  {
+    "rank": 8219,
+    "percentile": 81.97042551
+  },
+  {
+    "rank": 8284,
+    "percentile": 81.86727451
+  },
+  {
+    "rank": 8292,
+    "percentile": 81.83779587
+  },
+  {
+    "rank": 8329,
+    "percentile": 81.75900682
+  },
+  {
+    "rank": 8331,
+    "percentile": 81.75900682
+  },
+  {
+    "rank": 8375,
+    "percentile": 81.66817025
+  },
+  {
+    "rank": 8402,
+    "percentile": 81.6052371
+  },
+  {
+    "rank": 8412,
+    "percentile": 81.58055243
+  },
+  {
+    "rank": 8414,
+    "percentile": 81.58015024
+  },
+  {
+    "rank": 8447,
+    "percentile": 81.5152666
+  },
+  {
+    "rank": 8461,
+    "percentile": 81.4594418
+  },
+  {
+    "rank": 8522,
+    "percentile": 81.31720144
+  },
+  {
+    "rank": 8543,
+    "percentile": 81.25824153
+  },
+  {
+    "rank": 8549,
+    "percentile": 81.23552935
+  },
+  {
+    "rank": 8587,
+    "percentile": 81.15175182
+  },
+  {
+    "rank": 8592,
+    "percentile": 81.1359338
+  },
+  {
+    "rank": 8606,
+    "percentile": 81.10899682
+  },
+  {
+    "rank": 8615,
+    "percentile": 81.09106088
+  },
+  {
+    "rank": 8617,
+    "percentile": 81.08417479
+  },
+  {
+    "rank": 8621,
+    "percentile": 81.08021538
+  },
+  {
+    "rank": 8628,
+    "percentile": 81.07647213
+  },
+  {
+    "rank": 8670,
+    "percentile": 80.97231591
+  },
+  {
+    "rank": 8728,
+    "percentile": 80.88991699
+  },
+  {
+    "rank": 8756,
+    "percentile": 80.83589827
+  },
+  {
+    "rank": 8761,
+    "percentile": 80.81665766
+  },
+  {
+    "rank": 8764,
+    "percentile": 80.81392115
+  },
+  {
+    "rank": 8820,
+    "percentile": 80.70587523
+  },
+  {
+    "rank": 8823,
+    "percentile": 80.69856744
+  },
+  {
+    "rank": 8893,
+    "percentile": 80.56960116
+  },
+  {
+    "rank": 8941,
+    "percentile": 80.48003462
+  },
+  {
+    "rank": 8959,
+    "percentile": 80.4298162
+  },
+  {
+    "rank": 8987,
+    "percentile": 80.38598263
+  },
+  {
+    "rank": 9005,
+    "percentile": 80.36569715
+  },
+  {
+    "rank": 9016,
+    "percentile": 80.34523602
+  },
+  {
+    "rank": 9053,
+    "percentile": 80.25416437
+  },
+  {
+    "rank": 9054,
+    "percentile": 80.24488987
+  },
+  {
+    "rank": 9055,
+    "percentile": 80.24488987
+  },
+  {
+    "rank": 9059,
+    "percentile": 80.24330368
+  },
+  {
+    "rank": 9073,
+    "percentile": 80.23193664
+  },
+  {
+    "rank": 9091,
+    "percentile": 80.17864543
+  },
+  {
+    "rank": 9107,
+    "percentile": 80.13226994
+  },
+  {
+    "rank": 9156,
+    "percentile": 80.06267997
+  },
+  {
+    "rank": 9157,
+    "percentile": 80.05991769
+  },
+  {
+    "rank": 9175,
+    "percentile": 80.03204632
+  },
+  {
+    "rank": 9186,
+    "percentile": 80.01889686
+  },
+  {
+    "rank": 9207,
+    "percentile": 79.97343074
+  },
+  {
+    "rank": 9216,
+    "percentile": 79.9541369
+  },
+  {
+    "rank": 9230,
+    "percentile": 79.94273233
+  },
+  {
+    "rank": 9320,
+    "percentile": 79.79248733
+  },
+  {
+    "rank": 9342,
+    "percentile": 79.74147272
+  },
+  {
+    "rank": 9363,
+    "percentile": 79.69581173
+  },
+  {
+    "rank": 9421,
+    "percentile": 79.59710332
+  },
+  {
+    "rank": 9434,
+    "percentile": 79.5629263
+  },
+  {
+    "rank": 9461,
+    "percentile": 79.52235979
+  },
+  {
+    "rank": 9462,
+    "percentile": 79.52160881
+  },
+  {
+    "rank": 9471,
+    "percentile": 79.49784058
+  },
+  {
+    "rank": 9485,
+    "percentile": 79.47543337
+  },
+  {
+    "rank": 9491,
+    "percentile": 79.45165357
+  },
+  {
+    "rank": 9522,
+    "percentile": 79.39169124
+  },
+  {
+    "rank": 9530,
+    "percentile": 79.38015431
+  },
+  {
+    "rank": 9547,
+    "percentile": 79.34695908
+  },
+  {
+    "rank": 9574,
+    "percentile": 79.26812138
+  },
+  {
+    "rank": 9598,
+    "percentile": 79.23710235
+  },
+  {
+    "rank": 9606,
+    "percentile": 79.21904683
+  },
+  {
+    "rank": 9636,
+    "percentile": 79.16760449
+  },
+  {
+    "rank": 9657,
+    "percentile": 79.11701261
+  },
+  {
+    "rank": 9668,
+    "percentile": 79.10117183
+  },
+  {
+    "rank": 9672,
+    "percentile": 79.09194105
+  },
+  {
+    "rank": 9683,
+    "percentile": 79.06435806
+  },
+  {
+    "rank": 9690,
+    "percentile": 79.05593927
+  },
+  {
+    "rank": 9693,
+    "percentile": 79.05593927
+  },
+  {
+    "rank": 9707,
+    "percentile": 78.9811295
+  },
+  {
+    "rank": 9782,
+    "percentile": 78.83754772
+  },
+  {
+    "rank": 9801,
+    "percentile": 78.78792296
+  },
+  {
+    "rank": 9806,
+    "percentile": 78.78019462
+  },
+  {
+    "rank": 9850,
+    "percentile": 78.71048821
+  },
+  {
+    "rank": 9880,
+    "percentile": 78.63373363
+  },
+  {
+    "rank": 9883,
+    "percentile": 78.62902039
+  },
+  {
+    "rank": 9890,
+    "percentile": 78.61794975
+  },
+  {
+    "rank": 9968,
+    "percentile": 78.44883981
+  },
+  {
+    "rank": 9994,
+    "percentile": 78.39989881
+  },
+  {
+    "rank": 10025,
+    "percentile": 78.33302659
+  },
+  {
+    "rank": 10027,
+    "percentile": 78.33139262
+  },
+  {
+    "rank": 10076,
+    "percentile": 78.25020226
+  },
+  {
+    "rank": 10155,
+    "percentile": 78.11514633
+  },
+  {
+    "rank": 10159,
+    "percentile": 78.1142396
+  },
+  {
+    "rank": 10196,
+    "percentile": 78.02904848
+  },
+  {
+    "rank": 10213,
+    "percentile": 77.99788873
+  },
+  {
+    "rank": 10218,
+    "percentile": 77.99299354
+  },
+  {
+    "rank": 10226,
+    "percentile": 77.96777783
+  },
+  {
+    "rank": 10245,
+    "percentile": 77.93509851
+  },
+  {
+    "rank": 10250,
+    "percentile": 77.91859957
+  },
+  {
+    "rank": 10257,
+    "percentile": 77.91427709
+  },
+  {
+    "rank": 10270,
+    "percentile": 77.88749276
+  },
+  {
+    "rank": 10298,
+    "percentile": 77.82926214
+  },
+  {
+    "rank": 10328,
+    "percentile": 77.76514309
+  },
+  {
+    "rank": 10352,
+    "percentile": 77.71967484
+  },
+  {
+    "rank": 10374,
+    "percentile": 77.66476128
+  },
+  {
+    "rank": 10404,
+    "percentile": 77.59766651
+  },
+  {
+    "rank": 10415,
+    "percentile": 77.58288899
+  },
+  {
+    "rank": 10429,
+    "percentile": 77.57788183
+  },
+  {
+    "rank": 10466,
+    "percentile": 77.50041379
+  },
+  {
+    "rank": 10472,
+    "percentile": 77.49679997
+  },
+  {
+    "rank": 10475,
+    "percentile": 77.48661805
+  },
+  {
+    "rank": 10496,
+    "percentile": 77.43133041
+  },
+  {
+    "rank": 10500,
+    "percentile": 77.42673374
+  },
+  {
+    "rank": 10548,
+    "percentile": 77.36229397
+  },
+  {
+    "rank": 10562,
+    "percentile": 77.31425483
+  },
+  {
+    "rank": 10593,
+    "percentile": 77.23296301
+  },
+  {
+    "rank": 10595,
+    "percentile": 77.22978995
+  },
+  {
+    "rank": 10621,
+    "percentile": 77.18627399
+  },
+  {
+    "rank": 10656,
+    "percentile": 77.12228382
+  },
+  {
+    "rank": 10666,
+    "percentile": 77.11113871
+  },
+  {
+    "rank": 10689,
+    "percentile": 77.06713287
+  },
+  {
+    "rank": 10718,
+    "percentile": 77.01692099
+  },
+  {
+    "rank": 10757,
+    "percentile": 76.92725826
+  },
+  {
+    "rank": 10758,
+    "percentile": 76.92725826
+  },
+  {
+    "rank": 10780,
+    "percentile": 76.87156064
+  },
+  {
+    "rank": 10793,
+    "percentile": 76.86297264
+  },
+  {
+    "rank": 10795,
+    "percentile": 76.86069374
+  },
+  {
+    "rank": 10807,
+    "percentile": 76.82952179
+  },
+  {
+    "rank": 10810,
+    "percentile": 76.81781725
+  },
+  {
+    "rank": 10816,
+    "percentile": 76.8115236
+  },
+  {
+    "rank": 10821,
+    "percentile": 76.79797266
+  },
+  {
+    "rank": 10866,
+    "percentile": 76.69596204
+  },
+  {
+    "rank": 10890,
+    "percentile": 76.63179205
+  },
+  {
+    "rank": 10896,
+    "percentile": 76.62246949
+  },
+  {
+    "rank": 10920,
+    "percentile": 76.56314748
+  },
+  {
+    "rank": 10925,
+    "percentile": 76.54777408
+  },
+  {
+    "rank": 10943,
+    "percentile": 76.49921352
+  },
+  {
+    "rank": 10952,
+    "percentile": 76.48263963
+  },
+  {
+    "rank": 10963,
+    "percentile": 76.45674978
+  },
+  {
+    "rank": 10987,
+    "percentile": 76.42275532
+  },
+  {
+    "rank": 11004,
+    "percentile": 76.39362446
+  },
+  {
+    "rank": 11041,
+    "percentile": 76.30654182
+  },
+  {
+    "rank": 11054,
+    "percentile": 76.27075762
+  },
+  {
+    "rank": 11064,
+    "percentile": 76.25510877
+  },
+  {
+    "rank": 11073,
+    "percentile": 76.23392392
+  },
+  {
+    "rank": 11077,
+    "percentile": 76.22226672
+  },
+  {
+    "rank": 11098,
+    "percentile": 76.18102826
+  },
+  {
+    "rank": 11108,
+    "percentile": 76.13990589
+  },
+  {
+    "rank": 11109,
+    "percentile": 76.13990589
+  },
+  {
+    "rank": 11116,
+    "percentile": 76.13336101
+  },
+  {
+    "rank": 11132,
+    "percentile": 76.09891388
+  },
+  {
+    "rank": 11148,
+    "percentile": 76.07792259
+  },
+  {
+    "rank": 11200,
+    "percentile": 75.97485377
+  },
+  {
+    "rank": 11215,
+    "percentile": 75.94500759
+  },
+  {
+    "rank": 11253,
+    "percentile": 75.85098753
+  },
+  {
+    "rank": 11262,
+    "percentile": 75.83853207
+  },
+  {
+    "rank": 11296,
+    "percentile": 75.78221033
+  },
+  {
+    "rank": 11308,
+    "percentile": 75.76317885
+  },
+  {
+    "rank": 11316,
+    "percentile": 75.73934132
+  },
+  {
+    "rank": 11336,
+    "percentile": 75.69783206
+  },
+  {
+    "rank": 11348,
+    "percentile": 75.65786339
+  },
+  {
+    "rank": 11387,
+    "percentile": 75.59000084
+  },
+  {
+    "rank": 11480,
+    "percentile": 75.36982774
+  },
+  {
+    "rank": 11504,
+    "percentile": 75.31572836
+  },
+  {
+    "rank": 11530,
+    "percentile": 75.26893648
+  },
+  {
+    "rank": 11544,
+    "percentile": 75.24380971
+  },
+  {
+    "rank": 11565,
+    "percentile": 75.19916117
+  },
+  {
+    "rank": 11597,
+    "percentile": 75.12745578
+  },
+  {
+    "rank": 11622,
+    "percentile": 75.06913015
+  },
+  {
+    "rank": 11645,
+    "percentile": 75.02335899
+  },
+  {
+    "rank": 11686,
+    "percentile": 74.92658357
+  },
+  {
+    "rank": 11694,
+    "percentile": 74.91753328
+  },
+  {
+    "rank": 11752,
+    "percentile": 74.80368994
+  },
+  {
+    "rank": 11793,
+    "percentile": 74.73315337
+  },
+  {
+    "rank": 11880,
+    "percentile": 74.56714417
+  },
+  {
+    "rank": 11909,
+    "percentile": 74.49573423
+  },
+  {
+    "rank": 11955,
+    "percentile": 74.41313817
+  },
+  {
+    "rank": 11977,
+    "percentile": 74.35178916
+  },
+  {
+    "rank": 11996,
+    "percentile": 74.32656428
+  },
+  {
+    "rank": 12007,
+    "percentile": 74.30492949
+  },
+  {
+    "rank": 12056,
+    "percentile": 74.19285937
+  },
+  {
+    "rank": 12061,
+    "percentile": 74.18650977
+  },
+  {
+    "rank": 12077,
+    "percentile": 74.15164743
+  },
+  {
+    "rank": 12084,
+    "percentile": 74.13884904
+  },
+  {
+    "rank": 12122,
+    "percentile": 74.06457085
+  },
+  {
+    "rank": 12125,
+    "percentile": 74.06163398
+  },
+  {
+    "rank": 12126,
+    "percentile": 74.06163398
+  },
+  {
+    "rank": 12158,
+    "percentile": 74.01276132
+  },
+  {
+    "rank": 12171,
+    "percentile": 73.97184806
+  },
+  {
+    "rank": 12195,
+    "percentile": 73.88960366
+  },
+  {
+    "rank": 12204,
+    "percentile": 73.86757407
+  },
+  {
+    "rank": 12206,
+    "percentile": 73.86483273
+  },
+  {
+    "rank": 12210,
+    "percentile": 73.85559457
+  },
+  {
+    "rank": 12273,
+    "percentile": 73.73450889
+  },
+  {
+    "rank": 12285,
+    "percentile": 73.71667729
+  },
+  {
+    "rank": 12298,
+    "percentile": 73.7003199
+  },
+  {
+    "rank": 12344,
+    "percentile": 73.59141724
+  },
+  {
+    "rank": 12383,
+    "percentile": 73.4966515
+  },
+  {
+    "rank": 12461,
+    "percentile": 73.37961811
+  },
+  {
+    "rank": 12492,
+    "percentile": 73.33691607
+  },
+  {
+    "rank": 12502,
+    "percentile": 73.31425086
+  },
+  {
+    "rank": 12576,
+    "percentile": 73.14305646
+  },
+  {
+    "rank": 12587,
+    "percentile": 73.11820879
+  },
+  {
+    "rank": 12590,
+    "percentile": 73.10415806
+  },
+  {
+    "rank": 12609,
+    "percentile": 73.07381411
+  },
+  {
+    "rank": 12638,
+    "percentile": 73.01703843
+  },
+  {
+    "rank": 12646,
+    "percentile": 72.99452237
+  },
+  {
+    "rank": 12660,
+    "percentile": 72.94911288
+  },
+  {
+    "rank": 12663,
+    "percentile": 72.93321548
+  },
+  {
+    "rank": 12768,
+    "percentile": 72.67560748
+  },
+  {
+    "rank": 12798,
+    "percentile": 72.59809828
+  },
+  {
+    "rank": 12816,
+    "percentile": 72.57048738
+  },
+  {
+    "rank": 12817,
+    "percentile": 72.57048738
+  },
+  {
+    "rank": 12869,
+    "percentile": 72.46455335
+  },
+  {
+    "rank": 12891,
+    "percentile": 72.41813363
+  },
+  {
+    "rank": 12898,
+    "percentile": 72.41315669
+  },
+  {
+    "rank": 12927,
+    "percentile": 72.33644906
+  },
+  {
+    "rank": 12936,
+    "percentile": 72.32628812
+  },
+  {
+    "rank": 12941,
+    "percentile": 72.31740983
+  },
+  {
+    "rank": 12947,
+    "percentile": 72.30550545
+  },
+  {
+    "rank": 12963,
+    "percentile": 72.28465413
+  },
+  {
+    "rank": 12981,
+    "percentile": 72.24153533
+  },
+  {
+    "rank": 13073,
+    "percentile": 72.04977207
+  },
+  {
+    "rank": 13078,
+    "percentile": 72.03546714
+  },
+  {
+    "rank": 13083,
+    "percentile": 72.02265883
+  },
+  {
+    "rank": 13091,
+    "percentile": 72.01287221
+  },
+  {
+    "rank": 13171,
+    "percentile": 71.82757477
+  },
+  {
+    "rank": 13184,
+    "percentile": 71.78304247
+  },
+  {
+    "rank": 13210,
+    "percentile": 71.73863964
+  },
+  {
+    "rank": 13218,
+    "percentile": 71.71822028
+  },
+  {
+    "rank": 13270,
+    "percentile": 71.58258584
+  },
+  {
+    "rank": 13294,
+    "percentile": 71.54561102
+  },
+  {
+    "rank": 13306,
+    "percentile": 71.528267
+  },
+  {
+    "rank": 13315,
+    "percentile": 71.50349669
+  },
+  {
+    "rank": 13322,
+    "percentile": 71.47090007
+  },
+  {
+    "rank": 13338,
+    "percentile": 71.46410126
+  },
+  {
+    "rank": 13355,
+    "percentile": 71.41067514
+  },
+  {
+    "rank": 13369,
+    "percentile": 71.38929489
+  },
+  {
+    "rank": 13374,
+    "percentile": 71.38401128
+  },
+  {
+    "rank": 13377,
+    "percentile": 71.36289805
+  },
+  {
+    "rank": 13386,
+    "percentile": 71.34537352
+  },
+  {
+    "rank": 13396,
+    "percentile": 71.32934138
+  },
+  {
+    "rank": 13433,
+    "percentile": 71.23032018
+  },
+  {
+    "rank": 13471,
+    "percentile": 71.17833262
+  },
+  {
+    "rank": 13475,
+    "percentile": 71.17312551
+  },
+  {
+    "rank": 13487,
+    "percentile": 71.14447286
+  },
+  {
+    "rank": 13563,
+    "percentile": 71.0012779
+  },
+  {
+    "rank": 13576,
+    "percentile": 70.98555564
+  },
+  {
+    "rank": 13607,
+    "percentile": 70.90493444
+  },
+  {
+    "rank": 13664,
+    "percentile": 70.79231265
+  },
+  {
+    "rank": 13665,
+    "percentile": 70.78904022
+  },
+  {
+    "rank": 13686,
+    "percentile": 70.73824027
+  },
+  {
+    "rank": 13697,
+    "percentile": 70.72465887
+  },
+  {
+    "rank": 13704,
+    "percentile": 70.7147415
+  },
+  {
+    "rank": 13744,
+    "percentile": 70.63751648
+  },
+  {
+    "rank": 13773,
+    "percentile": 70.57966036
+  },
+  {
+    "rank": 13797,
+    "percentile": 70.51983021
+  },
+  {
+    "rank": 13821,
+    "percentile": 70.47439198
+  },
+  {
+    "rank": 13831,
+    "percentile": 70.46275882
+  },
+  {
+    "rank": 13834,
+    "percentile": 70.44634363
+  },
+  {
+    "rank": 13845,
+    "percentile": 70.41815172
+  },
+  {
+    "rank": 13858,
+    "percentile": 70.38064705
+  },
+  {
+    "rank": 13859,
+    "percentile": 70.37916306
+  },
+  {
+    "rank": 13895,
+    "percentile": 70.29571027
+  },
+  {
+    "rank": 13924,
+    "percentile": 70.23416812
+  },
+  {
+    "rank": 13935,
+    "percentile": 70.21013014
+  },
+  {
+    "rank": 13936,
+    "percentile": 70.21013014
+  },
+  {
+    "rank": 13963,
+    "percentile": 70.14283795
+  },
+  {
+    "rank": 14074,
+    "percentile": 69.94720866
+  },
+  {
+    "rank": 14081,
+    "percentile": 69.93789935
+  },
+  {
+    "rank": 14106,
+    "percentile": 69.90918447
+  },
+  {
+    "rank": 14249,
+    "percentile": 69.56441788
+  },
+  {
+    "rank": 14277,
+    "percentile": 69.49948073
+  },
+  {
+    "rank": 14286,
+    "percentile": 69.49001996
+  },
+  {
+    "rank": 14293,
+    "percentile": 69.48113973
+  },
+  {
+    "rank": 14336,
+    "percentile": 69.37569048
+  },
+  {
+    "rank": 14350,
+    "percentile": 69.35234078
+  },
+  {
+    "rank": 14367,
+    "percentile": 69.31758916
+  },
+  {
+    "rank": 14374,
+    "percentile": 69.30550132
+  },
+  {
+    "rank": 14400,
+    "percentile": 69.26687162
+  },
+  {
+    "rank": 14415,
+    "percentile": 69.20711644
+  },
+  {
+    "rank": 14429,
+    "percentile": 69.19290312
+  },
+  {
+    "rank": 14444,
+    "percentile": 69.15398621
+  },
+  {
+    "rank": 14458,
+    "percentile": 69.13755724
+  },
+  {
+    "rank": 14470,
+    "percentile": 69.11216812
+  },
+  {
+    "rank": 14505,
+    "percentile": 69.0280152
+  },
+  {
+    "rank": 14510,
+    "percentile": 69.02457003
+  },
+  {
+    "rank": 14545,
+    "percentile": 68.94170212
+  },
+  {
+    "rank": 14551,
+    "percentile": 68.93156138
+  },
+  {
+    "rank": 14557,
+    "percentile": 68.90728636
+  },
+  {
+    "rank": 14567,
+    "percentile": 68.89787619
+  },
+  {
+    "rank": 14605,
+    "percentile": 68.81827244
+  },
+  {
+    "rank": 14675,
+    "percentile": 68.67291837
+  },
+  {
+    "rank": 14686,
+    "percentile": 68.65629176
+  },
+  {
+    "rank": 14726,
+    "percentile": 68.59317521
+  },
+  {
+    "rank": 14751,
+    "percentile": 68.55433352
+  },
+  {
+    "rank": 14753,
+    "percentile": 68.55433352
+  },
+  {
+    "rank": 14757,
+    "percentile": 68.54571794
+  },
+  {
+    "rank": 14761,
+    "percentile": 68.53023679
+  },
+  {
+    "rank": 14813,
+    "percentile": 68.39888563
+  },
+  {
+    "rank": 14821,
+    "percentile": 68.39192934
+  },
+  {
+    "rank": 14834,
+    "percentile": 68.37768827
+  },
+  {
+    "rank": 14843,
+    "percentile": 68.35906498
+  },
+  {
+    "rank": 14880,
+    "percentile": 68.27774879
+  },
+  {
+    "rank": 14930,
+    "percentile": 68.17710314
+  },
+  {
+    "rank": 14935,
+    "percentile": 68.15691934
+  },
+  {
+    "rank": 14945,
+    "percentile": 68.13016799
+  },
+  {
+    "rank": 14989,
+    "percentile": 68.02136709
+  },
+  {
+    "rank": 14992,
+    "percentile": 68.01474801
+  },
+  {
+    "rank": 15012,
+    "percentile": 67.9816005
+  },
+  {
+    "rank": 15062,
+    "percentile": 67.86125031
+  },
+  {
+    "rank": 15086,
+    "percentile": 67.8253679
+  },
+  {
+    "rank": 15087,
+    "percentile": 67.82426207
+  },
+  {
+    "rank": 15114,
+    "percentile": 67.78682574
+  },
+  {
+    "rank": 15147,
+    "percentile": 67.70443411
+  },
+  {
+    "rank": 15151,
+    "percentile": 67.70325782
+  },
+  {
+    "rank": 15165,
+    "percentile": 67.67582349
+  },
+  {
+    "rank": 15242,
+    "percentile": 67.51571299
+  },
+  {
+    "rank": 15309,
+    "percentile": 67.35187919
+  },
+  {
+    "rank": 15361,
+    "percentile": 67.23468594
+  },
+  {
+    "rank": 15380,
+    "percentile": 67.17469186
+  },
+  {
+    "rank": 15382,
+    "percentile": 67.16586172
+  },
+  {
+    "rank": 15385,
+    "percentile": 67.1582533
+  },
+  {
+    "rank": 15388,
+    "percentile": 67.15798731
+  },
+  {
+    "rank": 15394,
+    "percentile": 67.13078977
+  },
+  {
+    "rank": 15402,
+    "percentile": 67.11749931
+  },
+  {
+    "rank": 15496,
+    "percentile": 66.93841658
+  },
+  {
+    "rank": 15504,
+    "percentile": 66.93628329
+  },
+  {
+    "rank": 15561,
+    "percentile": 66.79165537
+  },
+  {
+    "rank": 15598,
+    "percentile": 66.68819304
+  },
+  {
+    "rank": 15733,
+    "percentile": 66.43631193
+  },
+  {
+    "rank": 15740,
+    "percentile": 66.42274883
+  },
+  {
+    "rank": 15771,
+    "percentile": 66.36034961
+  },
+  {
+    "rank": 15794,
+    "percentile": 66.31809153
+  },
+  {
+    "rank": 15818,
+    "percentile": 66.23684004
+  },
+  {
+    "rank": 15840,
+    "percentile": 66.21117053
+  },
+  {
+    "rank": 15850,
+    "percentile": 66.18788061
+  },
+  {
+    "rank": 15871,
+    "percentile": 66.13685021
+  },
+  {
+    "rank": 15907,
+    "percentile": 66.06330562
+  },
+  {
+    "rank": 15929,
+    "percentile": 66.02866437
+  },
+  {
+    "rank": 15957,
+    "percentile": 65.94096156
+  },
+  {
+    "rank": 16007,
+    "percentile": 65.84877024
+  },
+  {
+    "rank": 16063,
+    "percentile": 65.76725275
+  },
+  {
+    "rank": 16082,
+    "percentile": 65.73194605
+  },
+  {
+    "rank": 16124,
+    "percentile": 65.64544517
+  },
+  {
+    "rank": 16150,
+    "percentile": 65.60714115
+  },
+  {
+    "rank": 16154,
+    "percentile": 65.59569167
+  },
+  {
+    "rank": 16164,
+    "percentile": 65.56684393
+  },
+  {
+    "rank": 16174,
+    "percentile": 65.56090991
+  },
+  {
+    "rank": 16183,
+    "percentile": 65.52191955
+  },
+  {
+    "rank": 16236,
+    "percentile": 65.42184813
+  },
+  {
+    "rank": 16269,
+    "percentile": 65.34781477
+  },
+  {
+    "rank": 16300,
+    "percentile": 65.28515482
+  },
+  {
+    "rank": 16351,
+    "percentile": 65.16687375
+  },
+  {
+    "rank": 16362,
+    "percentile": 65.15640546
+  },
+  {
+    "rank": 16369,
+    "percentile": 65.1353797
+  },
+  {
+    "rank": 16394,
+    "percentile": 65.08740079
+  },
+  {
+    "rank": 16402,
+    "percentile": 65.0509
+  },
+  {
+    "rank": 16447,
+    "percentile": 64.97381924
+  },
+  {
+    "rank": 16497,
+    "percentile": 64.86980449
+  },
+  {
+    "rank": 16499,
+    "percentile": 64.8654416
+  },
+  {
+    "rank": 16500,
+    "percentile": 64.8654416
+  },
+  {
+    "rank": 16518,
+    "percentile": 64.83317924
+  },
+  {
+    "rank": 16520,
+    "percentile": 64.83207062
+  },
+  {
+    "rank": 16548,
+    "percentile": 64.76223286
+  },
+  {
+    "rank": 16614,
+    "percentile": 64.6439157
+  },
+  {
+    "rank": 16631,
+    "percentile": 64.58129183
+  },
+  {
+    "rank": 16708,
+    "percentile": 64.43344645
+  },
+  {
+    "rank": 16785,
+    "percentile": 64.2754194
+  },
+  {
+    "rank": 16792,
+    "percentile": 64.26051864
+  },
+  {
+    "rank": 16815,
+    "percentile": 64.21221108
+  },
+  {
+    "rank": 16822,
+    "percentile": 64.18752022
+  },
+  {
+    "rank": 16917,
+    "percentile": 63.99345675
+  },
+  {
+    "rank": 16938,
+    "percentile": 63.95526022
+  },
+  {
+    "rank": 16957,
+    "percentile": 63.91035383
+  },
+  {
+    "rank": 16994,
+    "percentile": 63.84003766
+  },
+  {
+    "rank": 17019,
+    "percentile": 63.79042374
+  },
+  {
+    "rank": 17040,
+    "percentile": 63.75558407
+  },
+  {
+    "rank": 17048,
+    "percentile": 63.7387492
+  },
+  {
+    "rank": 17064,
+    "percentile": 63.6671046
+  },
+  {
+    "rank": 17071,
+    "percentile": 63.66298753
+  },
+  {
+    "rank": 17075,
+    "percentile": 63.65958965
+  },
+  {
+    "rank": 17083,
+    "percentile": 63.65652574
+  },
+  {
+    "rank": 17091,
+    "percentile": 63.62519707
+  },
+  {
+    "rank": 17098,
+    "percentile": 63.61140927
+  },
+  {
+    "rank": 17178,
+    "percentile": 63.42675546
+  },
+  {
+    "rank": 17184,
+    "percentile": 63.42099728
+  },
+  {
+    "rank": 17217,
+    "percentile": 63.35697649
+  },
+  {
+    "rank": 17275,
+    "percentile": 63.22253291
+  },
+  {
+    "rank": 17278,
+    "percentile": 63.22075621
+  },
+  {
+    "rank": 17309,
+    "percentile": 63.16353595
+  },
+  {
+    "rank": 17372,
+    "percentile": 63.06641247
+  },
+  {
+    "rank": 17392,
+    "percentile": 63.0265541
+  },
+  {
+    "rank": 17396,
+    "percentile": 63.00738001
+  },
+  {
+    "rank": 17466,
+    "percentile": 62.87988883
+  },
+  {
+    "rank": 17471,
+    "percentile": 62.87450751
+  },
+  {
+    "rank": 17478,
+    "percentile": 62.85761835
+  },
+  {
+    "rank": 17500,
+    "percentile": 62.79937783
+  },
+  {
+    "rank": 17518,
+    "percentile": 62.75856823
+  },
+  {
+    "rank": 17531,
+    "percentile": 62.73285917
+  },
+  {
+    "rank": 17538,
+    "percentile": 62.71665154
+  },
+  {
+    "rank": 17545,
+    "percentile": 62.69646319
+  },
+  {
+    "rank": 17559,
+    "percentile": 62.66158344
+  },
+  {
+    "rank": 17570,
+    "percentile": 62.64963586
+  },
+  {
+    "rank": 17590,
+    "percentile": 62.61220834
+  },
+  {
+    "rank": 17595,
+    "percentile": 62.60013562
+  },
+  {
+    "rank": 17657,
+    "percentile": 62.46821489
+  },
+  {
+    "rank": 17668,
+    "percentile": 62.46406938
+  },
+  {
+    "rank": 17690,
+    "percentile": 62.42845544
+  },
+  {
+    "rank": 17699,
+    "percentile": 62.41182262
+  },
+  {
+    "rank": 17764,
+    "percentile": 62.28007551
+  },
+  {
+    "rank": 17782,
+    "percentile": 62.24448626
+  },
+  {
+    "rank": 17789,
+    "percentile": 62.22290869
+  },
+  {
+    "rank": 17808,
+    "percentile": 62.19320566
+  },
+  {
+    "rank": 17850,
+    "percentile": 62.10689139
+  },
+  {
+    "rank": 17879,
+    "percentile": 62.0514624
+  },
+  {
+    "rank": 18010,
+    "percentile": 61.78200139
+  },
+  {
+    "rank": 18019,
+    "percentile": 61.7675096
+  },
+  {
+    "rank": 18045,
+    "percentile": 61.71581273
+  },
+  {
+    "rank": 18138,
+    "percentile": 61.47164555
+  },
+  {
+    "rank": 18144,
+    "percentile": 61.45261635
+  },
+  {
+    "rank": 18281,
+    "percentile": 61.18736232
+  },
+  {
+    "rank": 18339,
+    "percentile": 61.06437853
+  },
+  {
+    "rank": 18348,
+    "percentile": 61.04676368
+  },
+  {
+    "rank": 18379,
+    "percentile": 60.96354038
+  },
+  {
+    "rank": 18445,
+    "percentile": 60.78992947
+  },
+  {
+    "rank": 18465,
+    "percentile": 60.76339398
+  },
+  {
+    "rank": 18515,
+    "percentile": 60.64007772
+  },
+  {
+    "rank": 18521,
+    "percentile": 60.62926915
+  },
+  {
+    "rank": 18526,
+    "percentile": 60.62676078
+  },
+  {
+    "rank": 18528,
+    "percentile": 60.6248776
+  },
+  {
+    "rank": 18552,
+    "percentile": 60.55315395
+  },
+  {
+    "rank": 18566,
+    "percentile": 60.50787402
+  },
+  {
+    "rank": 18580,
+    "percentile": 60.48686791
+  },
+  {
+    "rank": 18593,
+    "percentile": 60.45981496
+  },
+  {
+    "rank": 18598,
+    "percentile": 60.44502287
+  },
+  {
+    "rank": 18609,
+    "percentile": 60.4197979
+  },
+  {
+    "rank": 18611,
+    "percentile": 60.41853878
+  },
+  {
+    "rank": 18640,
+    "percentile": 60.3549055
+  },
+  {
+    "rank": 18648,
+    "percentile": 60.3445908
+  },
+  {
+    "rank": 18694,
+    "percentile": 60.26088263
+  },
+  {
+    "rank": 18711,
+    "percentile": 60.23383078
+  },
+  {
+    "rank": 18720,
+    "percentile": 60.20463965
+  },
+  {
+    "rank": 18833,
+    "percentile": 59.96032682
+  },
+  {
+    "rank": 18896,
+    "percentile": 59.85596421
+  },
+  {
+    "rank": 18930,
+    "percentile": 59.78359413
+  },
+  {
+    "rank": 18940,
+    "percentile": 59.76064092
+  },
+  {
+    "rank": 18949,
+    "percentile": 59.74013408
+  },
+  {
+    "rank": 18998,
+    "percentile": 59.64299549
+  },
+  {
+    "rank": 19020,
+    "percentile": 59.58286413
+  },
+  {
+    "rank": 19026,
+    "percentile": 59.56441783
+  },
+  {
+    "rank": 19076,
+    "percentile": 59.45248068
+  },
+  {
+    "rank": 19118,
+    "percentile": 59.36245295
+  },
+  {
+    "rank": 19157,
+    "percentile": 59.27209533
+  },
+  {
+    "rank": 19169,
+    "percentile": 59.24488132
+  },
+  {
+    "rank": 19195,
+    "percentile": 59.21567478
+  },
+  {
+    "rank": 19199,
+    "percentile": 59.20756383
+  },
+  {
+    "rank": 19212,
+    "percentile": 59.186355
+  },
+  {
+    "rank": 19345,
+    "percentile": 58.92260378
+  },
+  {
+    "rank": 19364,
+    "percentile": 58.87534354
+  },
+  {
+    "rank": 19379,
+    "percentile": 58.85806074
+  },
+  {
+    "rank": 19393,
+    "percentile": 58.82943263
+  },
+  {
+    "rank": 19420,
+    "percentile": 58.76051493
+  },
+  {
+    "rank": 19437,
+    "percentile": 58.72199887
+  },
+  {
+    "rank": 19444,
+    "percentile": 58.70698669
+  },
+  {
+    "rank": 19446,
+    "percentile": 58.70203716
+  },
+  {
+    "rank": 19483,
+    "percentile": 58.61470894
+  },
+  {
+    "rank": 19487,
+    "percentile": 58.60034738
+  },
+  {
+    "rank": 19568,
+    "percentile": 58.39707827
+  },
+  {
+    "rank": 19570,
+    "percentile": 58.39495635
+  },
+  {
+    "rank": 19583,
+    "percentile": 58.38030699
+  },
+  {
+    "rank": 19618,
+    "percentile": 58.3227492
+  },
+  {
+    "rank": 19641,
+    "percentile": 58.26244147
+  },
+  {
+    "rank": 19652,
+    "percentile": 58.24493376
+  },
+  {
+    "rank": 19687,
+    "percentile": 58.16535763
+  },
+  {
+    "rank": 19708,
+    "percentile": 58.10877178
+  },
+  {
+    "rank": 19724,
+    "percentile": 58.07396276
+  },
+  {
+    "rank": 19732,
+    "percentile": 58.0504094
+  },
+  {
+    "rank": 19735,
+    "percentile": 58.04623791
+  },
+  {
+    "rank": 19765,
+    "percentile": 58.0090274
+  },
+  {
+    "rank": 19773,
+    "percentile": 57.97385153
+  },
+  {
+    "rank": 19776,
+    "percentile": 57.96874654
+  },
+  {
+    "rank": 19788,
+    "percentile": 57.93790538
+  },
+  {
+    "rank": 19800,
+    "percentile": 57.91962913
+  },
+  {
+    "rank": 19823,
+    "percentile": 57.88309741
+  },
+  {
+    "rank": 19871,
+    "percentile": 57.75992921
+  },
+  {
+    "rank": 19955,
+    "percentile": 57.5665368
+  },
+  {
+    "rank": 19991,
+    "percentile": 57.47917427
+  },
+  {
+    "rank": 20063,
+    "percentile": 57.28425136
+  },
+  {
+    "rank": 20143,
+    "percentile": 57.13260833
+  },
+  {
+    "rank": 20146,
+    "percentile": 57.12965292
+  },
+  {
+    "rank": 20170,
+    "percentile": 57.08885122
+  },
+  {
+    "rank": 20172,
+    "percentile": 57.08648571
+  },
+  {
+    "rank": 20250,
+    "percentile": 56.91149663
+  },
+  {
+    "rank": 20251,
+    "percentile": 56.91149663
+  },
+  {
+    "rank": 20286,
+    "percentile": 56.82762622
+  },
+  {
+    "rank": 20317,
+    "percentile": 56.76965038
+  },
+  {
+    "rank": 20321,
+    "percentile": 56.76161007
+  },
+  {
+    "rank": 20413,
+    "percentile": 56.52408328
+  },
+  {
+    "rank": 20442,
+    "percentile": 56.47524237
+  },
+  {
+    "rank": 20485,
+    "percentile": 56.37876011
+  },
+  {
+    "rank": 20499,
+    "percentile": 56.35308789
+  },
+  {
+    "rank": 20504,
+    "percentile": 56.3512391
+  },
+  {
+    "rank": 20513,
+    "percentile": 56.33756415
+  },
+  {
+    "rank": 20514,
+    "percentile": 56.32861091
+  },
+  {
+    "rank": 20522,
+    "percentile": 56.30640175
+  },
+  {
+    "rank": 20527,
+    "percentile": 56.29014267
+  },
+  {
+    "rank": 20542,
+    "percentile": 56.26722572
+  },
+  {
+    "rank": 20571,
+    "percentile": 56.20709291
+  },
+  {
+    "rank": 20589,
+    "percentile": 56.1696884
+  },
+  {
+    "rank": 20652,
+    "percentile": 56.0641455
+  },
+  {
+    "rank": 20662,
+    "percentile": 56.03335617
+  },
+  {
+    "rank": 20677,
+    "percentile": 56.01171943
+  },
+  {
+    "rank": 20718,
+    "percentile": 55.92695926
+  },
+  {
+    "rank": 20733,
+    "percentile": 55.88755018
+  },
+  {
+    "rank": 20743,
+    "percentile": 55.87112079
+  },
+  {
+    "rank": 20760,
+    "percentile": 55.8329757
+  },
+  {
+    "rank": 20799,
+    "percentile": 55.74799301
+  },
+  {
+    "rank": 20800,
+    "percentile": 55.74713382
+  },
+  {
+    "rank": 20805,
+    "percentile": 55.74363907
+  },
+  {
+    "rank": 20843,
+    "percentile": 55.63575301
+  },
+  {
+    "rank": 20863,
+    "percentile": 55.58807134
+  },
+  {
+    "rank": 20886,
+    "percentile": 55.52416471
+  },
+  {
+    "rank": 20923,
+    "percentile": 55.45239742
+  },
+  {
+    "rank": 20948,
+    "percentile": 55.3918256
+  },
+  {
+    "rank": 20978,
+    "percentile": 55.32014235
+  },
+  {
+    "rank": 20987,
+    "percentile": 55.30396164
+  },
+  {
+    "rank": 20994,
+    "percentile": 55.29042081
+  },
+  {
+    "rank": 21009,
+    "percentile": 55.26891617
+  },
+  {
+    "rank": 21045,
+    "percentile": 55.17952971
+  },
+  {
+    "rank": 21072,
+    "percentile": 55.14512405
+  },
+  {
+    "rank": 21079,
+    "percentile": 55.12274562
+  },
+  {
+    "rank": 21112,
+    "percentile": 55.05934355
+  },
+  {
+    "rank": 21158,
+    "percentile": 54.98110381
+  },
+  {
+    "rank": 21210,
+    "percentile": 54.84839589
+  },
+  {
+    "rank": 21296,
+    "percentile": 54.68895958
+  },
+  {
+    "rank": 21318,
+    "percentile": 54.64492122
+  },
+  {
+    "rank": 21320,
+    "percentile": 54.62981688
+  },
+  {
+    "rank": 21327,
+    "percentile": 54.62112097
+  },
+  {
+    "rank": 21372,
+    "percentile": 54.52266322
+  },
+  {
+    "rank": 21394,
+    "percentile": 54.48130808
+  },
+  {
+    "rank": 21441,
+    "percentile": 54.36836296
+  },
+  {
+    "rank": 21447,
+    "percentile": 54.36342374
+  },
+  {
+    "rank": 21449,
+    "percentile": 54.36064048
+  },
+  {
+    "rank": 21466,
+    "percentile": 54.33172666
+  },
+  {
+    "rank": 21469,
+    "percentile": 54.32872331
+  },
+  {
+    "rank": 21474,
+    "percentile": 54.32506623
+  },
+  {
+    "rank": 21516,
+    "percentile": 54.21598248
+  },
+  {
+    "rank": 21559,
+    "percentile": 54.13547004
+  },
+  {
+    "rank": 21577,
+    "percentile": 54.08199554
+  },
+  {
+    "rank": 21610,
+    "percentile": 54.03105517
+  },
+  {
+    "rank": 21616,
+    "percentile": 54.00180963
+  },
+  {
+    "rank": 21625,
+    "percentile": 53.98417176
+  },
+  {
+    "rank": 21652,
+    "percentile": 53.89684142
+  },
+  {
+    "rank": 21681,
+    "percentile": 53.85206027
+  },
+  {
+    "rank": 21750,
+    "percentile": 53.70758373
+  },
+  {
+    "rank": 21781,
+    "percentile": 53.65540013
+  },
+  {
+    "rank": 21835,
+    "percentile": 53.52251162
+  },
+  {
+    "rank": 21904,
+    "percentile": 53.35933474
+  },
+  {
+    "rank": 21917,
+    "percentile": 53.34233707
+  },
+  {
+    "rank": 21950,
+    "percentile": 53.27996162
+  },
+  {
+    "rank": 21952,
+    "percentile": 53.27996162
+  },
+  {
+    "rank": 21963,
+    "percentile": 53.23301968
+  },
+  {
+    "rank": 22013,
+    "percentile": 53.14665328
+  },
+  {
+    "rank": 22031,
+    "percentile": 53.10092949
+  },
+  {
+    "rank": 22052,
+    "percentile": 53.06262496
+  },
+  {
+    "rank": 22054,
+    "percentile": 53.05959483
+  },
+  {
+    "rank": 22080,
+    "percentile": 53.00752626
+  },
+  {
+    "rank": 22103,
+    "percentile": 52.95352813
+  },
+  {
+    "rank": 22117,
+    "percentile": 52.91812872
+  },
+  {
+    "rank": 22123,
+    "percentile": 52.90289855
+  },
+  {
+    "rank": 22141,
+    "percentile": 52.84273632
+  },
+  {
+    "rank": 22146,
+    "percentile": 52.83571307
+  },
+  {
+    "rank": 22167,
+    "percentile": 52.7909815
+  },
+  {
+    "rank": 22168,
+    "percentile": 52.79019456
+  },
+  {
+    "rank": 22181,
+    "percentile": 52.76738993
+  },
+  {
+    "rank": 22183,
+    "percentile": 52.76502996
+  },
+  {
+    "rank": 22196,
+    "percentile": 52.74039709
+  },
+  {
+    "rank": 22212,
+    "percentile": 52.68990707
+  },
+  {
+    "rank": 22284,
+    "percentile": 52.55081058
+  },
+  {
+    "rank": 22287,
+    "percentile": 52.54347359
+  },
+  {
+    "rank": 22309,
+    "percentile": 52.51551503
+  },
+  {
+    "rank": 22403,
+    "percentile": 52.30986018
+  },
+  {
+    "rank": 22405,
+    "percentile": 52.30113074
+  },
+  {
+    "rank": 22487,
+    "percentile": 52.08884708
+  },
+  {
+    "rank": 22519,
+    "percentile": 52.01774482
+  },
+  {
+    "rank": 22529,
+    "percentile": 51.99782281
+  },
+  {
+    "rank": 22570,
+    "percentile": 51.90672127
+  },
+  {
+    "rank": 22581,
+    "percentile": 51.87335318
+  },
+  {
+    "rank": 22583,
+    "percentile": 51.87225171
+  },
+  {
+    "rank": 22603,
+    "percentile": 51.79616501
+  },
+  {
+    "rank": 22642,
+    "percentile": 51.68620861
+  },
+  {
+    "rank": 22677,
+    "percentile": 51.60977338
+  },
+  {
+    "rank": 22723,
+    "percentile": 51.54239018
+  },
+  {
+    "rank": 22745,
+    "percentile": 51.48439779
+  },
+  {
+    "rank": 22764,
+    "percentile": 51.44864553
+  },
+  {
+    "rank": 22769,
+    "percentile": 51.43684552
+  },
+  {
+    "rank": 22776,
+    "percentile": 51.42065332
+  },
+  {
+    "rank": 22810,
+    "percentile": 51.34396725
+  },
+  {
+    "rank": 22821,
+    "percentile": 51.31986262
+  },
+  {
+    "rank": 22846,
+    "percentile": 51.26418181
+  },
+  {
+    "rank": 22879,
+    "percentile": 51.17784972
+  },
+  {
+    "rank": 22906,
+    "percentile": 51.10474899
+  },
+  {
+    "rank": 22909,
+    "percentile": 51.09745699
+  },
+  {
+    "rank": 22929,
+    "percentile": 51.06332013
+  },
+  {
+    "rank": 22964,
+    "percentile": 51.00571998
+  },
+  {
+    "rank": 22993,
+    "percentile": 50.91808849
+  },
+  {
+    "rank": 23091,
+    "percentile": 50.68256975
+  },
+  {
+    "rank": 23171,
+    "percentile": 50.5126846
+  },
+  {
+    "rank": 23185,
+    "percentile": 50.48507756
+  },
+  {
+    "rank": 23194,
+    "percentile": 50.46796722
+  },
+  {
+    "rank": 23200,
+    "percentile": 50.45379167
+  },
+  {
+    "rank": 23201,
+    "percentile": 50.45370667
+  },
+  {
+    "rank": 23262,
+    "percentile": 50.34377827
+  },
+  {
+    "rank": 23296,
+    "percentile": 50.25703059
+  },
+  {
+    "rank": 23319,
+    "percentile": 50.20432188
+  },
+  {
+    "rank": 23328,
+    "percentile": 50.15959226
+  },
+  {
+    "rank": 23371,
+    "percentile": 50.04921918
+  },
+  {
+    "rank": 23424,
+    "percentile": 49.92399493
+  },
+  {
+    "rank": 23455,
+    "percentile": 49.87155661
+  },
+  {
+    "rank": 23462,
+    "percentile": 49.85696039
+  },
+  {
+    "rank": 23468,
+    "percentile": 49.84164192
+  },
+  {
+    "rank": 23491,
+    "percentile": 49.78410986
+  },
+  {
+    "rank": 23499,
+    "percentile": 49.75660218
+  },
+  {
+    "rank": 23518,
+    "percentile": 49.73833853
+  },
+  {
+    "rank": 23533,
+    "percentile": 49.70913963
+  },
+  {
+    "rank": 23534,
+    "percentile": 49.70569412
+  },
+  {
+    "rank": 23536,
+    "percentile": 49.70384899
+  },
+  {
+    "rank": 23567,
+    "percentile": 49.65755636
+  },
+  {
+    "rank": 23586,
+    "percentile": 49.6150075
+  },
+  {
+    "rank": 23624,
+    "percentile": 49.52492722
+  },
+  {
+    "rank": 23695,
+    "percentile": 49.33996515
+  },
+  {
+    "rank": 23713,
+    "percentile": 49.28439198
+  },
+  {
+    "rank": 23733,
+    "percentile": 49.2473675
+  },
+  {
+    "rank": 23744,
+    "percentile": 49.23184305
+  },
+  {
+    "rank": 23751,
+    "percentile": 49.21423234
+  },
+  {
+    "rank": 23770,
+    "percentile": 49.15123616
+  },
+  {
+    "rank": 23787,
+    "percentile": 49.10651759
+  },
+  {
+    "rank": 23794,
+    "percentile": 49.09343931
+  },
+  {
+    "rank": 23800,
+    "percentile": 49.08013265
+  },
+  {
+    "rank": 23834,
+    "percentile": 49.0347799
+  },
+  {
+    "rank": 23900,
+    "percentile": 48.90779782
+  },
+  {
+    "rank": 23905,
+    "percentile": 48.90397685
+  },
+  {
+    "rank": 23907,
+    "percentile": 48.90256983
+  },
+  {
+    "rank": 23935,
+    "percentile": 48.83077954
+  },
+  {
+    "rank": 23936,
+    "percentile": 48.81926392
+  },
+  {
+    "rank": 23938,
+    "percentile": 48.8113298
+  },
+  {
+    "rank": 24045,
+    "percentile": 48.56763443
+  },
+  {
+    "rank": 24047,
+    "percentile": 48.56763443
+  },
+  {
+    "rank": 24061,
+    "percentile": 48.54863807
+  },
+  {
+    "rank": 24099,
+    "percentile": 48.4741011
+  },
+  {
+    "rank": 24103,
+    "percentile": 48.47044674
+  },
+  {
+    "rank": 24124,
+    "percentile": 48.41531184
+  },
+  {
+    "rank": 24131,
+    "percentile": 48.40099901
+  },
+  {
+    "rank": 24146,
+    "percentile": 48.37237915
+  },
+  {
+    "rank": 24163,
+    "percentile": 48.35268474
+  },
+  {
+    "rank": 24252,
+    "percentile": 48.16736167
+  },
+  {
+    "rank": 24255,
+    "percentile": 48.16425415
+  },
+  {
+    "rank": 24290,
+    "percentile": 48.09161112
+  },
+  {
+    "rank": 24340,
+    "percentile": 47.99724032
+  },
+  {
+    "rank": 24342,
+    "percentile": 47.98316234
+  },
+  {
+    "rank": 24354,
+    "percentile": 47.94963531
+  },
+  {
+    "rank": 24395,
+    "percentile": 47.83430536
+  },
+  {
+    "rank": 24441,
+    "percentile": 47.73508558
+  },
+  {
+    "rank": 24494,
+    "percentile": 47.63652828
+  },
+  {
+    "rank": 24495,
+    "percentile": 47.63370636
+  },
+  {
+    "rank": 24502,
+    "percentile": 47.61057478
+  },
+  {
+    "rank": 24524,
+    "percentile": 47.55957868
+  },
+  {
+    "rank": 24546,
+    "percentile": 47.50488169
+  },
+  {
+    "rank": 24600,
+    "percentile": 47.40147446
+  },
+  {
+    "rank": 24655,
+    "percentile": 47.28843979
+  },
+  {
+    "rank": 24667,
+    "percentile": 47.25500565
+  },
+  {
+    "rank": 24683,
+    "percentile": 47.20636043
+  },
+  {
+    "rank": 24826,
+    "percentile": 46.85518693
+  },
+  {
+    "rank": 24864,
+    "percentile": 46.77531472
+  },
+  {
+    "rank": 24872,
+    "percentile": 46.73949964
+  },
+  {
+    "rank": 24885,
+    "percentile": 46.72257587
+  },
+  {
+    "rank": 24895,
+    "percentile": 46.68616625
+  },
+  {
+    "rank": 24965,
+    "percentile": 46.53226848
+  },
+  {
+    "rank": 24990,
+    "percentile": 46.4917011
+  },
+  {
+    "rank": 25010,
+    "percentile": 46.44555085
+  },
+  {
+    "rank": 25016,
+    "percentile": 46.43018263
+  },
+  {
+    "rank": 25030,
+    "percentile": 46.37400261
+  },
+  {
+    "rank": 25077,
+    "percentile": 46.27305044
+  },
+  {
+    "rank": 25078,
+    "percentile": 46.27305044
+  },
+  {
+    "rank": 25091,
+    "percentile": 46.25245397
+  },
+  {
+    "rank": 25101,
+    "percentile": 46.2216345
+  },
+  {
+    "rank": 25104,
+    "percentile": 46.21426338
+  },
+  {
+    "rank": 25150,
+    "percentile": 46.08004755
+  },
+  {
+    "rank": 25159,
+    "percentile": 46.05459252
+  },
+  {
+    "rank": 25169,
+    "percentile": 46.02006566
+  },
+  {
+    "rank": 25288,
+    "percentile": 45.7535698
+  },
+  {
+    "rank": 25311,
+    "percentile": 45.68497118
+  },
+  {
+    "rank": 25314,
+    "percentile": 45.68110448
+  },
+  {
+    "rank": 25315,
+    "percentile": 45.68110448
+  },
+  {
+    "rank": 25362,
+    "percentile": 45.57207838
+  },
+  {
+    "rank": 25374,
+    "percentile": 45.54137191
+  },
+  {
+    "rank": 25396,
+    "percentile": 45.4966513
+  },
+  {
+    "rank": 25399,
+    "percentile": 45.48546866
+  },
+  {
+    "rank": 25479,
+    "percentile": 45.32329523
+  },
+  {
+    "rank": 25481,
+    "percentile": 45.32076175
+  },
+  {
+    "rank": 25491,
+    "percentile": 45.30811696
+  },
+  {
+    "rank": 25501,
+    "percentile": 45.2797461
+  },
+  {
+    "rank": 25510,
+    "percentile": 45.25733974
+  },
+  {
+    "rank": 25577,
+    "percentile": 45.11596833
+  },
+  {
+    "rank": 25597,
+    "percentile": 45.07967585
+  },
+  {
+    "rank": 25611,
+    "percentile": 45.06270239
+  },
+  {
+    "rank": 25665,
+    "percentile": 44.90691505
+  },
+  {
+    "rank": 25670,
+    "percentile": 44.90023285
+  },
+  {
+    "rank": 25675,
+    "percentile": 44.8960788
+  },
+  {
+    "rank": 25769,
+    "percentile": 44.72541656
+  },
+  {
+    "rank": 25773,
+    "percentile": 44.71418135
+  },
+  {
+    "rank": 25817,
+    "percentile": 44.61672709
+  },
+  {
+    "rank": 25832,
+    "percentile": 44.58389421
+  },
+  {
+    "rank": 25864,
+    "percentile": 44.52349889
+  },
+  {
+    "rank": 25891,
+    "percentile": 44.46590171
+  },
+  {
+    "rank": 25893,
+    "percentile": 44.46081966
+  },
+  {
+    "rank": 25922,
+    "percentile": 44.39176927
+  },
+  {
+    "rank": 25936,
+    "percentile": 44.3752186
+  },
+  {
+    "rank": 25943,
+    "percentile": 44.35320854
+  },
+  {
+    "rank": 25944,
+    "percentile": 44.35320854
+  },
+  {
+    "rank": 25958,
+    "percentile": 44.34231411
+  },
+  {
+    "rank": 25974,
+    "percentile": 44.30851693
+  },
+  {
+    "rank": 26070,
+    "percentile": 44.10472288
+  },
+  {
+    "rank": 26075,
+    "percentile": 44.09833294
+  },
+  {
+    "rank": 26099,
+    "percentile": 44.02166436
+  },
+  {
+    "rank": 26129,
+    "percentile": 43.94952776
+  },
+  {
+    "rank": 26162,
+    "percentile": 43.86425429
+  },
+  {
+    "rank": 26166,
+    "percentile": 43.85984828
+  },
+  {
+    "rank": 26185,
+    "percentile": 43.82420594
+  },
+  {
+    "rank": 26197,
+    "percentile": 43.80303238
+  },
+  {
+    "rank": 26210,
+    "percentile": 43.77657296
+  },
+  {
+    "rank": 26230,
+    "percentile": 43.72241579
+  },
+  {
+    "rank": 26242,
+    "percentile": 43.69342879
+  },
+  {
+    "rank": 26298,
+    "percentile": 43.568174
+  },
+  {
+    "rank": 26309,
+    "percentile": 43.52237065
+  },
+  {
+    "rank": 26313,
+    "percentile": 43.50532998
+  },
+  {
+    "rank": 26356,
+    "percentile": 43.4192244
+  },
+  {
+    "rank": 26366,
+    "percentile": 43.4121444
+  },
+  {
+    "rank": 26433,
+    "percentile": 43.24580588
+  },
+  {
+    "rank": 26476,
+    "percentile": 43.16136689
+  },
+  {
+    "rank": 26518,
+    "percentile": 43.08962447
+  },
+  {
+    "rank": 26523,
+    "percentile": 43.07913276
+  },
+  {
+    "rank": 26524,
+    "percentile": 43.07913276
+  },
+  {
+    "rank": 26534,
+    "percentile": 43.05996934
+  },
+  {
+    "rank": 26558,
+    "percentile": 42.99505248
+  },
+  {
+    "rank": 26591,
+    "percentile": 42.95020357
+  },
+  {
+    "rank": 26625,
+    "percentile": 42.86452816
+  },
+  {
+    "rank": 26646,
+    "percentile": 42.81653407
+  },
+  {
+    "rank": 26660,
+    "percentile": 42.75587157
+  },
+  {
+    "rank": 26693,
+    "percentile": 42.6871106
+  },
+  {
+    "rank": 26703,
+    "percentile": 42.66427527
+  },
+  {
+    "rank": 26727,
+    "percentile": 42.61303691
+  },
+  {
+    "rank": 26868,
+    "percentile": 42.26661298
+  },
+  {
+    "rank": 26882,
+    "percentile": 42.22056003
+  },
+  {
+    "rank": 26926,
+    "percentile": 42.11533847
+  },
+  {
+    "rank": 26955,
+    "percentile": 42.0453996
+  },
+  {
+    "rank": 26958,
+    "percentile": 42.03931692
+  },
+  {
+    "rank": 26965,
+    "percentile": 42.03661989
+  },
+  {
+    "rank": 26974,
+    "percentile": 42.02171387
+  },
+  {
+    "rank": 26982,
+    "percentile": 42.01127895
+  },
+  {
+    "rank": 27001,
+    "percentile": 41.93032832
+  },
+  {
+    "rank": 27004,
+    "percentile": 41.92118925
+  },
+  {
+    "rank": 27024,
+    "percentile": 41.87307077
+  },
+  {
+    "rank": 27025,
+    "percentile": 41.87227253
+  },
+  {
+    "rank": 27091,
+    "percentile": 41.71216416
+  },
+  {
+    "rank": 27131,
+    "percentile": 41.61823637
+  },
+  {
+    "rank": 27196,
+    "percentile": 41.48637737
+  },
+  {
+    "rank": 27222,
+    "percentile": 41.43593958
+  },
+  {
+    "rank": 27268,
+    "percentile": 41.33043411
+  },
+  {
+    "rank": 27306,
+    "percentile": 41.25173302
+  },
+  {
+    "rank": 27317,
+    "percentile": 41.21622842
+  },
+  {
+    "rank": 27341,
+    "percentile": 41.16759951
+  },
+  {
+    "rank": 27348,
+    "percentile": 41.15126385
+  },
+  {
+    "rank": 27518,
+    "percentile": 40.80564245
+  },
+  {
+    "rank": 27527,
+    "percentile": 40.78317168
+  },
+  {
+    "rank": 27557,
+    "percentile": 40.71856505
+  },
+  {
+    "rank": 27574,
+    "percentile": 40.68204817
+  },
+  {
+    "rank": 27647,
+    "percentile": 40.50950174
+  },
+  {
+    "rank": 27725,
+    "percentile": 40.3246896
+  },
+  {
+    "rank": 27763,
+    "percentile": 40.22622229
+  },
+  {
+    "rank": 27798,
+    "percentile": 40.12085777
+  },
+  {
+    "rank": 27851,
+    "percentile": 40.02059473
+  },
+  {
+    "rank": 27883,
+    "percentile": 39.96461567
+  },
+  {
+    "rank": 27886,
+    "percentile": 39.94606572
+  },
+  {
+    "rank": 27902,
+    "percentile": 39.88531619
+  },
+  {
+    "rank": 27904,
+    "percentile": 39.88306218
+  },
+  {
+    "rank": 27913,
+    "percentile": 39.8720541
+  },
+  {
+    "rank": 27919,
+    "percentile": 39.85042868
+  },
+  {
+    "rank": 27978,
+    "percentile": 39.70699736
+  },
+  {
+    "rank": 28031,
+    "percentile": 39.59807843
+  },
+  {
+    "rank": 28065,
+    "percentile": 39.51849104
+  },
+  {
+    "rank": 28087,
+    "percentile": 39.46005737
+  },
+  {
+    "rank": 28170,
+    "percentile": 39.2837665
+  },
+  {
+    "rank": 28188,
+    "percentile": 39.25613995
+  },
+  {
+    "rank": 28222,
+    "percentile": 39.19620708
+  },
+  {
+    "rank": 28256,
+    "percentile": 39.11073874
+  },
+  {
+    "rank": 28305,
+    "percentile": 39.00039738
+  },
+  {
+    "rank": 28309,
+    "percentile": 38.99092863
+  },
+  {
+    "rank": 28340,
+    "percentile": 38.92717645
+  },
+  {
+    "rank": 28366,
+    "percentile": 38.86009004
+  },
+  {
+    "rank": 28367,
+    "percentile": 38.86009004
+  },
+  {
+    "rank": 28369,
+    "percentile": 38.85967522
+  },
+  {
+    "rank": 28409,
+    "percentile": 38.78332671
+  },
+  {
+    "rank": 28410,
+    "percentile": 38.78029467
+  },
+  {
+    "rank": 28469,
+    "percentile": 38.65617644
+  },
+  {
+    "rank": 28475,
+    "percentile": 38.63751945
+  },
+  {
+    "rank": 28557,
+    "percentile": 38.42258767
+  },
+  {
+    "rank": 28582,
+    "percentile": 38.36880633
+  },
+  {
+    "rank": 28587,
+    "percentile": 38.35886332
+  },
+  {
+    "rank": 28613,
+    "percentile": 38.29619989
+  },
+  {
+    "rank": 28623,
+    "percentile": 38.2813375
+  },
+  {
+    "rank": 28626,
+    "percentile": 38.2745049
+  },
+  {
+    "rank": 28654,
+    "percentile": 38.19626457
+  },
+  {
+    "rank": 28750,
+    "percentile": 37.94567816
+  },
+  {
+    "rank": 28778,
+    "percentile": 37.88052689
+  },
+  {
+    "rank": 28791,
+    "percentile": 37.87041324
+  },
+  {
+    "rank": 28807,
+    "percentile": 37.81535058
+  },
+  {
+    "rank": 28850,
+    "percentile": 37.72167742
+  },
+  {
+    "rank": 28864,
+    "percentile": 37.67084883
+  },
+  {
+    "rank": 28897,
+    "percentile": 37.60763083
+  },
+  {
+    "rank": 28908,
+    "percentile": 37.57908023
+  },
+  {
+    "rank": 28937,
+    "percentile": 37.48910549
+  },
+  {
+    "rank": 28969,
+    "percentile": 37.39158151
+  },
+  {
+    "rank": 28975,
+    "percentile": 37.3870607
+  },
+  {
+    "rank": 29008,
+    "percentile": 37.30437901
+  },
+  {
+    "rank": 29015,
+    "percentile": 37.30068814
+  },
+  {
+    "rank": 29019,
+    "percentile": 37.28268725
+  },
+  {
+    "rank": 29025,
+    "percentile": 37.27174552
+  },
+  {
+    "rank": 29026,
+    "percentile": 37.26383542
+  },
+  {
+    "rank": 29031,
+    "percentile": 37.25683818
+  },
+  {
+    "rank": 29066,
+    "percentile": 37.16950376
+  },
+  {
+    "rank": 29092,
+    "percentile": 37.1329452
+  },
+  {
+    "rank": 29117,
+    "percentile": 37.06941391
+  },
+  {
+    "rank": 29221,
+    "percentile": 36.83160933
+  },
+  {
+    "rank": 29225,
+    "percentile": 36.82193452
+  },
+  {
+    "rank": 29229,
+    "percentile": 36.81321348
+  },
+  {
+    "rank": 29323,
+    "percentile": 36.60378553
+  },
+  {
+    "rank": 29331,
+    "percentile": 36.58701943
+  },
+  {
+    "rank": 29342,
+    "percentile": 36.54136653
+  },
+  {
+    "rank": 29359,
+    "percentile": 36.48440941
+  },
+  {
+    "rank": 29379,
+    "percentile": 36.44337448
+  },
+  {
+    "rank": 29381,
+    "percentile": 36.42965494
+  },
+  {
+    "rank": 29470,
+    "percentile": 36.18935437
+  },
+  {
+    "rank": 29474,
+    "percentile": 36.18004286
+  },
+  {
+    "rank": 29479,
+    "percentile": 36.1708209
+  },
+  {
+    "rank": 29516,
+    "percentile": 36.10471587
+  },
+  {
+    "rank": 29534,
+    "percentile": 36.06612786
+  },
+  {
+    "rank": 29557,
+    "percentile": 36.01023751
+  },
+  {
+    "rank": 29576,
+    "percentile": 35.97012605
+  },
+  {
+    "rank": 29602,
+    "percentile": 35.92395763
+  },
+  {
+    "rank": 29616,
+    "percentile": 35.90232783
+  },
+  {
+    "rank": 29718,
+    "percentile": 35.64317356
+  },
+  {
+    "rank": 29747,
+    "percentile": 35.57293474
+  },
+  {
+    "rank": 29751,
+    "percentile": 35.57004074
+  },
+  {
+    "rank": 29773,
+    "percentile": 35.50747104
+  },
+  {
+    "rank": 29806,
+    "percentile": 35.42414594
+  },
+  {
+    "rank": 29837,
+    "percentile": 35.34438818
+  },
+  {
+    "rank": 29947,
+    "percentile": 35.08925223
+  },
+  {
+    "rank": 30004,
+    "percentile": 34.98767485
+  },
+  {
+    "rank": 30017,
+    "percentile": 34.96753016
+  },
+  {
+    "rank": 30079,
+    "percentile": 34.806256
+  },
+  {
+    "rank": 30086,
+    "percentile": 34.79657847
+  },
+  {
+    "rank": 30102,
+    "percentile": 34.74597453
+  },
+  {
+    "rank": 30147,
+    "percentile": 34.6577118
+  },
+  {
+    "rank": 30156,
+    "percentile": 34.63647935
+  },
+  {
+    "rank": 30187,
+    "percentile": 34.56441848
+  },
+  {
+    "rank": 30214,
+    "percentile": 34.50214491
+  },
+  {
+    "rank": 30276,
+    "percentile": 34.34581468
+  },
+  {
+    "rank": 30280,
+    "percentile": 34.34291525
+  },
+  {
+    "rank": 30319,
+    "percentile": 34.26887595
+  },
+  {
+    "rank": 30342,
+    "percentile": 34.20649169
+  },
+  {
+    "rank": 30360,
+    "percentile": 34.16324515
+  },
+  {
+    "rank": 30393,
+    "percentile": 34.05817526
+  },
+  {
+    "rank": 30444,
+    "percentile": 33.94423929
+  },
+  {
+    "rank": 30461,
+    "percentile": 33.9036051
+  },
+  {
+    "rank": 30505,
+    "percentile": 33.77598584
+  },
+  {
+    "rank": 30511,
+    "percentile": 33.7628887
+  },
+  {
+    "rank": 30529,
+    "percentile": 33.72635867
+  },
+  {
+    "rank": 30557,
+    "percentile": 33.64334046
+  },
+  {
+    "rank": 30564,
+    "percentile": 33.63058321
+  },
+  {
+    "rank": 30576,
+    "percentile": 33.59821898
+  },
+  {
+    "rank": 30627,
+    "percentile": 33.47005415
+  },
+  {
+    "rank": 30631,
+    "percentile": 33.46130179
+  },
+  {
+    "rank": 30637,
+    "percentile": 33.45932369
+  },
+  {
+    "rank": 30642,
+    "percentile": 33.43818998
+  },
+  {
+    "rank": 30676,
+    "percentile": 33.37285482
+  },
+  {
+    "rank": 30685,
+    "percentile": 33.34743832
+  },
+  {
+    "rank": 30701,
+    "percentile": 33.28741953
+  },
+  {
+    "rank": 30712,
+    "percentile": 33.26391812
+  },
+  {
+    "rank": 30713,
+    "percentile": 33.26352834
+  },
+  {
+    "rank": 30773,
+    "percentile": 33.1430683
+  },
+  {
+    "rank": 30776,
+    "percentile": 33.13877167
+  },
+  {
+    "rank": 30777,
+    "percentile": 33.13877167
+  },
+  {
+    "rank": 30801,
+    "percentile": 33.06252309
+  },
+  {
+    "rank": 30815,
+    "percentile": 33.0373033
+  },
+  {
+    "rank": 30818,
+    "percentile": 33.03048904
+  },
+  {
+    "rank": 30841,
+    "percentile": 32.97642968
+  },
+  {
+    "rank": 30933,
+    "percentile": 32.70529841
+  },
+  {
+    "rank": 30946,
+    "percentile": 32.66610208
+  },
+  {
+    "rank": 30953,
+    "percentile": 32.64029291
+  },
+  {
+    "rank": 31015,
+    "percentile": 32.51158473
+  },
+  {
+    "rank": 31018,
+    "percentile": 32.488766
+  },
+  {
+    "rank": 31027,
+    "percentile": 32.4671172
+  },
+  {
+    "rank": 31099,
+    "percentile": 32.28111527
+  },
+  {
+    "rank": 31104,
+    "percentile": 32.27308905
+  },
+  {
+    "rank": 31106,
+    "percentile": 32.26511377
+  },
+  {
+    "rank": 31124,
+    "percentile": 32.2268581
+  },
+  {
+    "rank": 31146,
+    "percentile": 32.17517597
+  },
+  {
+    "rank": 31157,
+    "percentile": 32.15093533
+  },
+  {
+    "rank": 31174,
+    "percentile": 32.07953125
+  },
+  {
+    "rank": 31192,
+    "percentile": 32.04004779
+  },
+  {
+    "rank": 31200,
+    "percentile": 31.99643598
+  },
+  {
+    "rank": 31218,
+    "percentile": 31.94476653
+  },
+  {
+    "rank": 31261,
+    "percentile": 31.8391738
+  },
+  {
+    "rank": 31272,
+    "percentile": 31.81519813
+  },
+  {
+    "rank": 31274,
+    "percentile": 31.81519813
+  },
+  {
+    "rank": 31278,
+    "percentile": 31.80787906
+  },
+  {
+    "rank": 31408,
+    "percentile": 31.48712726
+  },
+  {
+    "rank": 31424,
+    "percentile": 31.45696526
+  },
+  {
+    "rank": 31457,
+    "percentile": 31.35495491
+  },
+  {
+    "rank": 31516,
+    "percentile": 31.19880193
+  },
+  {
+    "rank": 31521,
+    "percentile": 31.18859904
+  },
+  {
+    "rank": 31574,
+    "percentile": 31.03826912
+  },
+  {
+    "rank": 31579,
+    "percentile": 31.01577405
+  },
+  {
+    "rank": 31599,
+    "percentile": 30.95887297
+  },
+  {
+    "rank": 31602,
+    "percentile": 30.95562774
+  },
+  {
+    "rank": 31617,
+    "percentile": 30.91978218
+  },
+  {
+    "rank": 31623,
+    "percentile": 30.89346284
+  },
+  {
+    "rank": 31640,
+    "percentile": 30.85878636
+  },
+  {
+    "rank": 31678,
+    "percentile": 30.76511997
+  },
+  {
+    "rank": 31730,
+    "percentile": 30.64392224
+  },
+  {
+    "rank": 31775,
+    "percentile": 30.49958859
+  },
+  {
+    "rank": 31787,
+    "percentile": 30.47660447
+  },
+  {
+    "rank": 31818,
+    "percentile": 30.40376872
+  },
+  {
+    "rank": 31871,
+    "percentile": 30.26068018
+  },
+  {
+    "rank": 31978,
+    "percentile": 29.99867141
+  },
+  {
+    "rank": 32050,
+    "percentile": 29.81209215
+  },
+  {
+    "rank": 32103,
+    "percentile": 29.66271254
+  },
+  {
+    "rank": 32112,
+    "percentile": 29.63402508
+  },
+  {
+    "rank": 32171,
+    "percentile": 29.50487295
+  },
+  {
+    "rank": 32189,
+    "percentile": 29.44041218
+  },
+  {
+    "rank": 32198,
+    "percentile": 29.4076957
+  },
+  {
+    "rank": 32249,
+    "percentile": 29.28719482
+  },
+  {
+    "rank": 32262,
+    "percentile": 29.25449116
+  },
+  {
+    "rank": 32266,
+    "percentile": 29.24061608
+  },
+  {
+    "rank": 32297,
+    "percentile": 29.14170796
+  },
+  {
+    "rank": 32309,
+    "percentile": 29.10732455
+  },
+  {
+    "rank": 32314,
+    "percentile": 29.07056325
+  },
+  {
+    "rank": 32335,
+    "percentile": 28.98733918
+  },
+  {
+    "rank": 32342,
+    "percentile": 28.96382648
+  },
+  {
+    "rank": 32423,
+    "percentile": 28.80863485
+  },
+  {
+    "rank": 32446,
+    "percentile": 28.74271711
+  },
+  {
+    "rank": 32455,
+    "percentile": 28.72515596
+  },
+  {
+    "rank": 32482,
+    "percentile": 28.6400013
+  },
+  {
+    "rank": 32507,
+    "percentile": 28.60016856
+  },
+  {
+    "rank": 32612,
+    "percentile": 28.35970388
+  },
+  {
+    "rank": 32664,
+    "percentile": 28.20197093
+  },
+  {
+    "rank": 32689,
+    "percentile": 28.13189724
+  },
+  {
+    "rank": 32698,
+    "percentile": 28.11357763
+  },
+  {
+    "rank": 32709,
+    "percentile": 28.06801735
+  },
+  {
+    "rank": 32718,
+    "percentile": 28.05574621
+  },
+  {
+    "rank": 32735,
+    "percentile": 28.01586253
+  },
+  {
+    "rank": 32757,
+    "percentile": 27.95263757
+  },
+  {
+    "rank": 32829,
+    "percentile": 27.77809726
+  },
+  {
+    "rank": 32923,
+    "percentile": 27.52098041
+  },
+  {
+    "rank": 32926,
+    "percentile": 27.5049711
+  },
+  {
+    "rank": 32950,
+    "percentile": 27.45908912
+  },
+  {
+    "rank": 32970,
+    "percentile": 27.39627527
+  },
+  {
+    "rank": 32973,
+    "percentile": 27.38886212
+  },
+  {
+    "rank": 32974,
+    "percentile": 27.3795427
+  },
+  {
+    "rank": 32999,
+    "percentile": 27.30891605
+  },
+  {
+    "rank": 33034,
+    "percentile": 27.24846881
+  },
+  {
+    "rank": 33040,
+    "percentile": 27.23265406
+  },
+  {
+    "rank": 33042,
+    "percentile": 27.23238238
+  },
+  {
+    "rank": 33047,
+    "percentile": 27.20172931
+  },
+  {
+    "rank": 33094,
+    "percentile": 27.09218557
+  },
+  {
+    "rank": 33110,
+    "percentile": 27.06061711
+  },
+  {
+    "rank": 33192,
+    "percentile": 26.864622
+  },
+  {
+    "rank": 33205,
+    "percentile": 26.82368555
+  },
+  {
+    "rank": 33253,
+    "percentile": 26.70785572
+  },
+  {
+    "rank": 33260,
+    "percentile": 26.6881226
+  },
+  {
+    "rank": 33296,
+    "percentile": 26.58451051
+  },
+  {
+    "rank": 33402,
+    "percentile": 26.31773694
+  },
+  {
+    "rank": 33409,
+    "percentile": 26.29350623
+  },
+  {
+    "rank": 33419,
+    "percentile": 26.25785882
+  },
+  {
+    "rank": 33429,
+    "percentile": 26.23501246
+  },
+  {
+    "rank": 33454,
+    "percentile": 26.18159369
+  },
+  {
+    "rank": 33474,
+    "percentile": 26.14032699
+  },
+  {
+    "rank": 33511,
+    "percentile": 26.04092145
+  },
+  {
+    "rank": 33515,
+    "percentile": 26.03407757
+  },
+  {
+    "rank": 33517,
+    "percentile": 26.02953046
+  },
+  {
+    "rank": 33556,
+    "percentile": 25.96617229
+  },
+  {
+    "rank": 33575,
+    "percentile": 25.92577786
+  },
+  {
+    "rank": 33580,
+    "percentile": 25.89763722
+  },
+  {
+    "rank": 33660,
+    "percentile": 25.67090034
+  },
+  {
+    "rank": 33731,
+    "percentile": 25.46063918
+  },
+  {
+    "rank": 33772,
+    "percentile": 25.35895805
+  },
+  {
+    "rank": 33779,
+    "percentile": 25.33202689
+  },
+  {
+    "rank": 33801,
+    "percentile": 25.27565885
+  },
+  {
+    "rank": 33831,
+    "percentile": 25.2006544
+  },
+  {
+    "rank": 33902,
+    "percentile": 25.00312318
+  },
+  {
+    "rank": 33904,
+    "percentile": 24.98923681
+  },
+  {
+    "rank": 33920,
+    "percentile": 24.96669327
+  },
+  {
+    "rank": 33953,
+    "percentile": 24.88667238
+  },
+  {
+    "rank": 34014,
+    "percentile": 24.73491267
+  },
+  {
+    "rank": 34050,
+    "percentile": 24.6403613
+  },
+  {
+    "rank": 34052,
+    "percentile": 24.63576064
+  },
+  {
+    "rank": 34070,
+    "percentile": 24.58443929
+  },
+  {
+    "rank": 34081,
+    "percentile": 24.55421106
+  },
+  {
+    "rank": 34085,
+    "percentile": 24.55415571
+  },
+  {
+    "rank": 34089,
+    "percentile": 24.52750119
+  },
+  {
+    "rank": 34090,
+    "percentile": 24.52736475
+  },
+  {
+    "rank": 34153,
+    "percentile": 24.33710159
+  },
+  {
+    "rank": 34206,
+    "percentile": 24.1710693
+  },
+  {
+    "rank": 34240,
+    "percentile": 24.02583298
+  },
+  {
+    "rank": 34290,
+    "percentile": 23.90111723
+  },
+  {
+    "rank": 34340,
+    "percentile": 23.73357299
+  },
+  {
+    "rank": 34349,
+    "percentile": 23.67911742
+  },
+  {
+    "rank": 34355,
+    "percentile": 23.67190022
+  },
+  {
+    "rank": 34393,
+    "percentile": 23.58346846
+  },
+  {
+    "rank": 34404,
+    "percentile": 23.55838417
+  },
+  {
+    "rank": 34439,
+    "percentile": 23.45654127
+  },
+  {
+    "rank": 34466,
+    "percentile": 23.40011274
+  },
+  {
+    "rank": 34468,
+    "percentile": 23.38943046
+  },
+  {
+    "rank": 34481,
+    "percentile": 23.36880038
+  },
+  {
+    "rank": 34492,
+    "percentile": 23.33634973
+  },
+  {
+    "rank": 34501,
+    "percentile": 23.30862444
+  },
+  {
+    "rank": 34509,
+    "percentile": 23.27603378
+  },
+  {
+    "rank": 34542,
+    "percentile": 23.15738168
+  },
+  {
+    "rank": 34614,
+    "percentile": 22.98148152
+  },
+  {
+    "rank": 34617,
+    "percentile": 22.96441496
+  },
+  {
+    "rank": 34660,
+    "percentile": 22.84733743
+  },
+  {
+    "rank": 34661,
+    "percentile": 22.8470823
+  },
+  {
+    "rank": 34696,
+    "percentile": 22.7261548
+  },
+  {
+    "rank": 34723,
+    "percentile": 22.64958858
+  },
+  {
+    "rank": 34792,
+    "percentile": 22.43638896
+  },
+  {
+    "rank": 34794,
+    "percentile": 22.432516
+  },
+  {
+    "rank": 34803,
+    "percentile": 22.41148882
+  },
+  {
+    "rank": 34805,
+    "percentile": 22.40441468
+  },
+  {
+    "rank": 34830,
+    "percentile": 22.33688137
+  },
+  {
+    "rank": 34833,
+    "percentile": 22.335877
+  },
+  {
+    "rank": 34899,
+    "percentile": 22.12344239
+  },
+  {
+    "rank": 34914,
+    "percentile": 22.08312385
+  },
+  {
+    "rank": 34922,
+    "percentile": 22.05393052
+  },
+  {
+    "rank": 34927,
+    "percentile": 22.04114399
+  },
+  {
+    "rank": 34968,
+    "percentile": 21.94172232
+  },
+  {
+    "rank": 34971,
+    "percentile": 21.93838293
+  },
+  {
+    "rank": 34972,
+    "percentile": 21.93838293
+  },
+  {
+    "rank": 34974,
+    "percentile": 21.93838293
+  },
+  {
+    "rank": 35015,
+    "percentile": 21.781703
+  },
+  {
+    "rank": 35032,
+    "percentile": 21.74356717
+  },
+  {
+    "rank": 35061,
+    "percentile": 21.704682
+  },
+  {
+    "rank": 35092,
+    "percentile": 21.58526351
+  },
+  {
+    "rank": 35135,
+    "percentile": 21.45292499
+  },
+  {
+    "rank": 35136,
+    "percentile": 21.45117469
+  },
+  {
+    "rank": 35163,
+    "percentile": 21.36571494
+  },
+  {
+    "rank": 35194,
+    "percentile": 21.27899927
+  },
+  {
+    "rank": 35202,
+    "percentile": 21.24974205
+  },
+  {
+    "rank": 35203,
+    "percentile": 21.24974205
+  },
+  {
+    "rank": 35218,
+    "percentile": 21.1914557
+  },
+  {
+    "rank": 35280,
+    "percentile": 21.01560609
+  },
+  {
+    "rank": 35281,
+    "percentile": 21.01001958
+  },
+  {
+    "rank": 35284,
+    "percentile": 20.99876605
+  },
+  {
+    "rank": 35313,
+    "percentile": 20.91307561
+  },
+  {
+    "rank": 35336,
+    "percentile": 20.86340116
+  },
+  {
+    "rank": 35357,
+    "percentile": 20.79668026
+  },
+  {
+    "rank": 35377,
+    "percentile": 20.75625229
+  },
+  {
+    "rank": 35386,
+    "percentile": 20.74306023
+  },
+  {
+    "rank": 35391,
+    "percentile": 20.73254177
+  },
+  {
+    "rank": 35433,
+    "percentile": 20.59951065
+  },
+  {
+    "rank": 35435,
+    "percentile": 20.59899011
+  },
+  {
+    "rank": 35440,
+    "percentile": 20.59164437
+  },
+  {
+    "rank": 35445,
+    "percentile": 20.58299439
+  },
+  {
+    "rank": 35448,
+    "percentile": 20.57155253
+  },
+  {
+    "rank": 35490,
+    "percentile": 20.45398175
+  },
+  {
+    "rank": 35507,
+    "percentile": 20.42658597
+  },
+  {
+    "rank": 35530,
+    "percentile": 20.37332931
+  },
+  {
+    "rank": 35560,
+    "percentile": 20.27770811
+  },
+  {
+    "rank": 35563,
+    "percentile": 20.25530455
+  },
+  {
+    "rank": 35566,
+    "percentile": 20.2412786
+  },
+  {
+    "rank": 35573,
+    "percentile": 20.23722589
+  },
+  {
+    "rank": 35601,
+    "percentile": 20.15611533
+  },
+  {
+    "rank": 35607,
+    "percentile": 20.14196763
+  },
+  {
+    "rank": 35634,
+    "percentile": 20.04728093
+  },
+  {
+    "rank": 35651,
+    "percentile": 19.99444988
+  },
+  {
+    "rank": 35653,
+    "percentile": 19.99052137
+  },
+  {
+    "rank": 35675,
+    "percentile": 19.93585181
+  },
+  {
+    "rank": 35693,
+    "percentile": 19.87953439
+  },
+  {
+    "rank": 35698,
+    "percentile": 19.86291596
+  },
+  {
+    "rank": 35717,
+    "percentile": 19.8027705
+  },
+  {
+    "rank": 35718,
+    "percentile": 19.80166781
+  },
+  {
+    "rank": 35720,
+    "percentile": 19.79183398
+  },
+  {
+    "rank": 35728,
+    "percentile": 19.77650669
+  },
+  {
+    "rank": 35738,
+    "percentile": 19.74252197
+  },
+  {
+    "rank": 35761,
+    "percentile": 19.67102619
+  },
+  {
+    "rank": 35802,
+    "percentile": 19.565088
+  },
+  {
+    "rank": 35839,
+    "percentile": 19.46892199
+  },
+  {
+    "rank": 35840,
+    "percentile": 19.46862
+  },
+  {
+    "rank": 35857,
+    "percentile": 19.42903908
+  },
+  {
+    "rank": 35897,
+    "percentile": 19.3073979
+  },
+  {
+    "rank": 35902,
+    "percentile": 19.29430178
+  },
+  {
+    "rank": 35905,
+    "percentile": 19.29246353
+  },
+  {
+    "rank": 35915,
+    "percentile": 19.27338049
+  },
+  {
+    "rank": 35921,
+    "percentile": 19.25183495
+  },
+  {
+    "rank": 35924,
+    "percentile": 19.23026885
+  },
+  {
+    "rank": 35984,
+    "percentile": 19.09121486
+  },
+  {
+    "rank": 36002,
+    "percentile": 19.02749077
+  },
+  {
+    "rank": 36050,
+    "percentile": 18.85997774
+  },
+  {
+    "rank": 36074,
+    "percentile": 18.78023832
+  },
+  {
+    "rank": 36078,
+    "percentile": 18.77524208
+  },
+  {
+    "rank": 36084,
+    "percentile": 18.74364869
+  },
+  {
+    "rank": 36085,
+    "percentile": 18.74364869
+  },
+  {
+    "rank": 36105,
+    "percentile": 18.68755024
+  },
+  {
+    "rank": 36115,
+    "percentile": 18.66292222
+  },
+  {
+    "rank": 36118,
+    "percentile": 18.64865269
+  },
+  {
+    "rank": 36132,
+    "percentile": 18.60447909
+  },
+  {
+    "rank": 36153,
+    "percentile": 18.52542057
+  },
+  {
+    "rank": 36154,
+    "percentile": 18.52542057
+  },
+  {
+    "rank": 36166,
+    "percentile": 18.50650173
+  },
+  {
+    "rank": 36171,
+    "percentile": 18.50029363
+  },
+  {
+    "rank": 36192,
+    "percentile": 18.42421879
+  },
+  {
+    "rank": 36219,
+    "percentile": 18.34444787
+  },
+  {
+    "rank": 36233,
+    "percentile": 18.30384814
+  },
+  {
+    "rank": 36251,
+    "percentile": 18.19838565
+  },
+  {
+    "rank": 36261,
+    "percentile": 18.18173989
+  },
+  {
+    "rank": 36264,
+    "percentile": 18.17412022
+  },
+  {
+    "rank": 36266,
+    "percentile": 18.17289443
+  },
+  {
+    "rank": 36289,
+    "percentile": 18.0805446
+  },
+  {
+    "rank": 36300,
+    "percentile": 18.04586285
+  },
+  {
+    "rank": 36306,
+    "percentile": 18.02408713
+  },
+  {
+    "rank": 36323,
+    "percentile": 17.98305365
+  },
+  {
+    "rank": 36337,
+    "percentile": 17.9161469
+  },
+  {
+    "rank": 36338,
+    "percentile": 17.9161469
+  },
+  {
+    "rank": 36396,
+    "percentile": 17.7600426
+  },
+  {
+    "rank": 36405,
+    "percentile": 17.71595346
+  },
+  {
+    "rank": 36412,
+    "percentile": 17.69346839
+  },
+  {
+    "rank": 36423,
+    "percentile": 17.65458107
+  },
+  {
+    "rank": 36441,
+    "percentile": 17.5849719
+  },
+  {
+    "rank": 36457,
+    "percentile": 17.5472351
+  },
+  {
+    "rank": 36485,
+    "percentile": 17.43548013
+  },
+  {
+    "rank": 36499,
+    "percentile": 17.42016998
+  },
+  {
+    "rank": 36504,
+    "percentile": 17.41539638
+  },
+  {
+    "rank": 36536,
+    "percentile": 17.29222513
+  },
+  {
+    "rank": 36549,
+    "percentile": 17.25611026
+  },
+  {
+    "rank": 36554,
+    "percentile": 17.23469477
+  },
+  {
+    "rank": 36564,
+    "percentile": 17.21444776
+  },
+  {
+    "rank": 36565,
+    "percentile": 17.211359
+  },
+  {
+    "rank": 36576,
+    "percentile": 17.18904336
+  },
+  {
+    "rank": 36580,
+    "percentile": 17.1819178
+  },
+  {
+    "rank": 36603,
+    "percentile": 17.0727523
+  },
+  {
+    "rank": 36610,
+    "percentile": 17.06062489
+  },
+  {
+    "rank": 36632,
+    "percentile": 16.95864203
+  },
+  {
+    "rank": 36675,
+    "percentile": 16.83146663
+  },
+  {
+    "rank": 36701,
+    "percentile": 16.73990442
+  },
+  {
+    "rank": 36702,
+    "percentile": 16.73990442
+  },
+  {
+    "rank": 36704,
+    "percentile": 16.73579907
+  },
+  {
+    "rank": 36712,
+    "percentile": 16.71770522
+  },
+  {
+    "rank": 36748,
+    "percentile": 16.57368739
+  },
+  {
+    "rank": 36753,
+    "percentile": 16.54722186
+  },
+  {
+    "rank": 36754,
+    "percentile": 16.54722186
+  },
+  {
+    "rank": 36765,
+    "percentile": 16.53131138
+  },
+  {
+    "rank": 36772,
+    "percentile": 16.5087533
+  },
+  {
+    "rank": 36785,
+    "percentile": 16.46751928
+  },
+  {
+    "rank": 36797,
+    "percentile": 16.4456832
+  },
+  {
+    "rank": 36821,
+    "percentile": 16.3828514
+  },
+  {
+    "rank": 36849,
+    "percentile": 16.28691285
+  },
+  {
+    "rank": 36861,
+    "percentile": 16.24907263
+  },
+  {
+    "rank": 36867,
+    "percentile": 16.22709422
+  },
+  {
+    "rank": 36883,
+    "percentile": 16.16146483
+  },
+  {
+    "rank": 36903,
+    "percentile": 16.1067512
+  },
+  {
+    "rank": 36913,
+    "percentile": 16.05052522
+  },
+  {
+    "rank": 36919,
+    "percentile": 16.04723867
+  },
+  {
+    "rank": 36947,
+    "percentile": 15.96454593
+  },
+  {
+    "rank": 36977,
+    "percentile": 15.86537101
+  },
+  {
+    "rank": 36984,
+    "percentile": 15.84719774
+  },
+  {
+    "rank": 37006,
+    "percentile": 15.78783707
+  },
+  {
+    "rank": 37025,
+    "percentile": 15.72407699
+  },
+  {
+    "rank": 37033,
+    "percentile": 15.7062037
+  },
+  {
+    "rank": 37036,
+    "percentile": 15.68943527
+  },
+  {
+    "rank": 37043,
+    "percentile": 15.63873746
+  },
+  {
+    "rank": 37055,
+    "percentile": 15.61125199
+  },
+  {
+    "rank": 37069,
+    "percentile": 15.56511434
+  },
+  {
+    "rank": 37099,
+    "percentile": 15.44772354
+  },
+  {
+    "rank": 37101,
+    "percentile": 15.43660074
+  },
+  {
+    "rank": 37102,
+    "percentile": 15.43070026
+  },
+  {
+    "rank": 37118,
+    "percentile": 15.37443414
+  },
+  {
+    "rank": 37156,
+    "percentile": 15.25589913
+  },
+  {
+    "rank": 37160,
+    "percentile": 15.24368552
+  },
+  {
+    "rank": 37224,
+    "percentile": 15.03296839
+  },
+  {
+    "rank": 37240,
+    "percentile": 14.92670273
+  },
+  {
+    "rank": 37243,
+    "percentile": 14.92526843
+  },
+  {
+    "rank": 37276,
+    "percentile": 14.83531508
+  },
+  {
+    "rank": 37312,
+    "percentile": 14.69568082
+  },
+  {
+    "rank": 37326,
+    "percentile": 14.65702303
+  },
+  {
+    "rank": 37331,
+    "percentile": 14.63698809
+  },
+  {
+    "rank": 37340,
+    "percentile": 14.60843087
+  },
+  {
+    "rank": 37343,
+    "percentile": 14.59495372
+  },
+  {
+    "rank": 37363,
+    "percentile": 14.50080232
+  },
+  {
+    "rank": 37383,
+    "percentile": 14.42787351
+  },
+  {
+    "rank": 37396,
+    "percentile": 14.39165121
+  },
+  {
+    "rank": 37413,
+    "percentile": 14.3418142
+  },
+  {
+    "rank": 37427,
+    "percentile": 14.30418795
+  },
+  {
+    "rank": 37431,
+    "percentile": 14.29495911
+  },
+  {
+    "rank": 37443,
+    "percentile": 14.23980157
+  },
+  {
+    "rank": 37444,
+    "percentile": 14.23872432
+  },
+  {
+    "rank": 37449,
+    "percentile": 14.19132264
+  },
+  {
+    "rank": 37467,
+    "percentile": 14.14044031
+  },
+  {
+    "rank": 37479,
+    "percentile": 14.09246898
+  },
+  {
+    "rank": 37483,
+    "percentile": 14.08401399
+  },
+  {
+    "rank": 37492,
+    "percentile": 14.0533886
+  },
+  {
+    "rank": 37501,
+    "percentile": 14.01226054
+  },
+  {
+    "rank": 37509,
+    "percentile": 13.98235468
+  },
+  {
+    "rank": 37536,
+    "percentile": 13.89716789
+  },
+  {
+    "rank": 37540,
+    "percentile": 13.89606444
+  },
+  {
+    "rank": 37541,
+    "percentile": 13.89606444
+  },
+  {
+    "rank": 37554,
+    "percentile": 13.82240346
+  },
+  {
+    "rank": 37573,
+    "percentile": 13.74039219
+  },
+  {
+    "rank": 37579,
+    "percentile": 13.71646628
+  },
+  {
+    "rank": 37625,
+    "percentile": 13.49382845
+  },
+  {
+    "rank": 37636,
+    "percentile": 13.43463675
+  },
+  {
+    "rank": 37644,
+    "percentile": 13.39376653
+  },
+  {
+    "rank": 37645,
+    "percentile": 13.39254074
+  },
+  {
+    "rank": 37648,
+    "percentile": 13.38398484
+  },
+  {
+    "rank": 37665,
+    "percentile": 13.33664242
+  },
+  {
+    "rank": 37666,
+    "percentile": 13.33523316
+  },
+  {
+    "rank": 37668,
+    "percentile": 13.32138904
+  },
+  {
+    "rank": 37685,
+    "percentile": 13.22535687
+  },
+  {
+    "rank": 37705,
+    "percentile": 13.15116636
+  },
+  {
+    "rank": 37718,
+    "percentile": 13.06771187
+  },
+  {
+    "rank": 37722,
+    "percentile": 13.06148801
+  },
+  {
+    "rank": 37725,
+    "percentile": 13.05692962
+  },
+  {
+    "rank": 37732,
+    "percentile": 13.03575321
+  },
+  {
+    "rank": 37761,
+    "percentile": 12.8954659
+  },
+  {
+    "rank": 37767,
+    "percentile": 12.8795325
+  },
+  {
+    "rank": 37782,
+    "percentile": 12.79726922
+  },
+  {
+    "rank": 37785,
+    "percentile": 12.7886225
+  },
+  {
+    "rank": 37826,
+    "percentile": 12.62198793
+  },
+  {
+    "rank": 37850,
+    "percentile": 12.52246047
+  },
+  {
+    "rank": 37860,
+    "percentile": 12.4845008
+  },
+  {
+    "rank": 37862,
+    "percentile": 12.48130535
+  },
+  {
+    "rank": 37875,
+    "percentile": 12.42627672
+  },
+  {
+    "rank": 37889,
+    "percentile": 12.35669221
+  },
+  {
+    "rank": 37893,
+    "percentile": 12.33206554
+  },
+  {
+    "rank": 37915,
+    "percentile": 12.24449093
+  },
+  {
+    "rank": 37931,
+    "percentile": 12.18730127
+  },
+  {
+    "rank": 37933,
+    "percentile": 12.18606653
+  },
+  {
+    "rank": 37951,
+    "percentile": 12.13983498
+  },
+  {
+    "rank": 37954,
+    "percentile": 12.13698255
+  },
+  {
+    "rank": 37955,
+    "percentile": 12.13698255
+  },
+  {
+    "rank": 37956,
+    "percentile": 12.13655418
+  },
+  {
+    "rank": 37957,
+    "percentile": 12.13478443
+  },
+  {
+    "rank": 37963,
+    "percentile": 12.07788565
+  },
+  {
+    "rank": 37964,
+    "percentile": 12.07497349
+  },
+  {
+    "rank": 37969,
+    "percentile": 12.04722468
+  },
+  {
+    "rank": 37971,
+    "percentile": 12.04613966
+  },
+  {
+    "rank": 37973,
+    "percentile": 12.04313495
+  },
+  {
+    "rank": 37978,
+    "percentile": 12.02533511
+  },
+  {
+    "rank": 37980,
+    "percentile": 12.02025864
+  },
+  {
+    "rank": 38013,
+    "percentile": 11.88089329
+  },
+  {
+    "rank": 38018,
+    "percentile": 11.86427306
+  },
+  {
+    "rank": 38029,
+    "percentile": 11.83141945
+  },
+  {
+    "rank": 38036,
+    "percentile": 11.77398324
+  },
+  {
+    "rank": 38045,
+    "percentile": 11.73365324
+  },
+  {
+    "rank": 38054,
+    "percentile": 11.70037116
+  },
+  {
+    "rank": 38057,
+    "percentile": 11.67653235
+  },
+  {
+    "rank": 38068,
+    "percentile": 11.58571099
+  },
+  {
+    "rank": 38080,
+    "percentile": 11.53198636
+  },
+  {
+    "rank": 38081,
+    "percentile": 11.52707989
+  },
+  {
+    "rank": 38093,
+    "percentile": 11.48847397
+  },
+  {
+    "rank": 38101,
+    "percentile": 11.44577704
+  },
+  {
+    "rank": 38103,
+    "percentile": 11.41897436
+  },
+  {
+    "rank": 38112,
+    "percentile": 11.38611839
+  },
+  {
+    "rank": 38120,
+    "percentile": 11.32462867
+  },
+  {
+    "rank": 38131,
+    "percentile": 11.27764881
+  },
+  {
+    "rank": 38153,
+    "percentile": 11.15037595
+  },
+  {
+    "rank": 38170,
+    "percentile": 11.0979222
+  },
+  {
+    "rank": 38188,
+    "percentile": 10.99715655
+  },
+  {
+    "rank": 38191,
+    "percentile": 10.99197712
+  },
+  {
+    "rank": 38194,
+    "percentile": 10.98225774
+  },
+  {
+    "rank": 38201,
+    "percentile": 10.96066119
+  },
+  {
+    "rank": 38211,
+    "percentile": 10.86382437
+  },
+  {
+    "rank": 38215,
+    "percentile": 10.85975695
+  },
+  {
+    "rank": 38233,
+    "percentile": 10.75947693
+  },
+  {
+    "rank": 38240,
+    "percentile": 10.71438046
+  },
+  {
+    "rank": 38245,
+    "percentile": 10.71188465
+  },
+  {
+    "rank": 38246,
+    "percentile": 10.70364593
+  },
+  {
+    "rank": 38260,
+    "percentile": 10.63575333
+  },
+  {
+    "rank": 38272,
+    "percentile": 10.58450974
+  },
+  {
+    "rank": 38289,
+    "percentile": 10.50037136
+  },
+  {
+    "rank": 38291,
+    "percentile": 10.49463955
+  },
+  {
+    "rank": 38298,
+    "percentile": 10.44151496
+  },
+  {
+    "rank": 38309,
+    "percentile": 10.38918355
+  },
+  {
+    "rank": 38310,
+    "percentile": 10.38918355
+  },
+  {
+    "rank": 38313,
+    "percentile": 10.36288782
+  },
+  {
+    "rank": 38328,
+    "percentile": 10.27498772
+  },
+  {
+    "rank": 38337,
+    "percentile": 10.22138347
+  },
+  {
+    "rank": 38338,
+    "percentile": 10.21602634
+  },
+  {
+    "rank": 38352,
+    "percentile": 10.17962944
+  },
+  {
+    "rank": 38356,
+    "percentile": 10.15504334
+  },
+  {
+    "rank": 38361,
+    "percentile": 10.14476048
+  },
+  {
+    "rank": 38362,
+    "percentile": 10.1444129
+  },
+  {
+    "rank": 38371,
+    "percentile": 10.09527026
+  },
+  {
+    "rank": 38398,
+    "percentile": 9.89897323
+  },
+  {
+    "rank": 38399,
+    "percentile": 9.89843216
+  },
+  {
+    "rank": 38401,
+    "percentile": 9.88273257
+  },
+  {
+    "rank": 38404,
+    "percentile": 9.86297036
+  },
+  {
+    "rank": 38407,
+    "percentile": 9.85596888
+  },
+  {
+    "rank": 38419,
+    "percentile": 9.80835121
+  },
+  {
+    "rank": 38420,
+    "percentile": 9.80693117
+  },
+  {
+    "rank": 38422,
+    "percentile": 9.80408044
+  },
+  {
+    "rank": 38443,
+    "percentile": 9.68331267
+  },
+  {
+    "rank": 38473,
+    "percentile": 9.51734881
+  },
+  {
+    "rank": 38498,
+    "percentile": 9.33598584
+  },
+  {
+    "rank": 38513,
+    "percentile": 9.27437728
+  },
+  {
+    "rank": 38516,
+    "percentile": 9.25210679
+  },
+  {
+    "rank": 38525,
+    "percentile": 9.2195492
+  },
+  {
+    "rank": 38529,
+    "percentile": 9.20788485
+  },
+  {
+    "rank": 38542,
+    "percentile": 9.13995572
+  },
+  {
+    "rank": 38572,
+    "percentile": 8.86024157
+  },
+  {
+    "rank": 38576,
+    "percentile": 8.84350739
+  },
+  {
+    "rank": 38589,
+    "percentile": 8.78507131
+  },
+  {
+    "rank": 38595,
+    "percentile": 8.77210118
+  },
+  {
+    "rank": 38601,
+    "percentile": 8.75076222
+  },
+  {
+    "rank": 38608,
+    "percentile": 8.70236592
+  },
+  {
+    "rank": 38611,
+    "percentile": 8.69073457
+  },
+  {
+    "rank": 38612,
+    "percentile": 8.66840267
+  },
+  {
+    "rank": 38619,
+    "percentile": 8.61946471
+  },
+  {
+    "rank": 38634,
+    "percentile": 8.55182604
+  },
+  {
+    "rank": 38637,
+    "percentile": 8.5138596
+  },
+  {
+    "rank": 38653,
+    "percentile": 8.40537141
+  },
+  {
+    "rank": 38656,
+    "percentile": 8.35579951
+  },
+  {
+    "rank": 38690,
+    "percentile": 8.12068719
+  },
+  {
+    "rank": 38701,
+    "percentile": 8.05079012
+  },
+  {
+    "rank": 38704,
+    "percentile": 8.04440406
+  },
+  {
+    "rank": 38711,
+    "percentile": 7.97584804
+  },
+  {
+    "rank": 38722,
+    "percentile": 7.92924681
+  },
+  {
+    "rank": 38730,
+    "percentile": 7.84000509
+  },
+  {
+    "rank": 38731,
+    "percentile": 7.83445423
+  },
+  {
+    "rank": 38732,
+    "percentile": 7.83258129
+  },
+  {
+    "rank": 38749,
+    "percentile": 7.69619637
+  },
+  {
+    "rank": 38760,
+    "percentile": 7.63975199
+  },
+  {
+    "rank": 38766,
+    "percentile": 7.60257213
+  },
+  {
+    "rank": 38772,
+    "percentile": 7.52819177
+  },
+  {
+    "rank": 38780,
+    "percentile": 7.48262776
+  },
+  {
+    "rank": 38782,
+    "percentile": 7.45276443
+  },
+  {
+    "rank": 38785,
+    "percentile": 7.43855901
+  },
+  {
+    "rank": 38790,
+    "percentile": 7.3979451
+  },
+  {
+    "rank": 38817,
+    "percentile": 7.25808866
+  },
+  {
+    "rank": 38818,
+    "percentile": 7.22316343
+  },
+  {
+    "rank": 38819,
+    "percentile": 7.22316343
+  },
+  {
+    "rank": 38826,
+    "percentile": 7.15394152
+  },
+  {
+    "rank": 38838,
+    "percentile": 7.07809637
+  },
+  {
+    "rank": 38841,
+    "percentile": 7.05076411
+  },
+  {
+    "rank": 38863,
+    "percentile": 6.84478627
+  },
+  {
+    "rank": 38866,
+    "percentile": 6.80304531
+  },
+  {
+    "rank": 38885,
+    "percentile": 6.65225159
+  },
+  {
+    "rank": 38904,
+    "percentile": 6.47099651
+  },
+  {
+    "rank": 38905,
+    "percentile": 6.46527669
+  },
+  {
+    "rank": 38906,
+    "percentile": 6.44911044
+  },
+  {
+    "rank": 38910,
+    "percentile": 6.43963388
+  },
+  {
+    "rank": 38924,
+    "percentile": 6.31467733
+  },
+  {
+    "rank": 38942,
+    "percentile": 6.13442068
+  },
+  {
+    "rank": 38952,
+    "percentile": 5.98772348
+  },
+  {
+    "rank": 38955,
+    "percentile": 5.9679131
+  },
+  {
+    "rank": 38965,
+    "percentile": 5.84493382
+  },
+  {
+    "rank": 38972,
+    "percentile": 5.73233308
+  },
+  {
+    "rank": 38980,
+    "percentile": 5.61501672
+  },
+  {
+    "rank": 38982,
+    "percentile": 5.58458587
+  },
+  {
+    "rank": 38988,
+    "percentile": 5.52468557
+  },
+  {
+    "rank": 38996,
+    "percentile": 5.43787353
+  },
+  {
+    "rank": 39009,
+    "percentile": 5.29521437
+  },
+  {
+    "rank": 39015,
+    "percentile": 5.25645528
+  },
+  {
+    "rank": 39020,
+    "percentile": 5.16699637
+  },
+  {
+    "rank": 39028,
+    "percentile": 5.11696522
+  },
+  {
+    "rank": 39031,
+    "percentile": 5.09551445
+  },
+  {
+    "rank": 39032,
+    "percentile": 5.05850109
+  },
+  {
+    "rank": 39033,
+    "percentile": 5.05476709
+  },
+  {
+    "rank": 39040,
+    "percentile": 4.93248305
+  },
+  {
+    "rank": 39053,
+    "percentile": 4.58922938
+  },
+  {
+    "rank": 39067,
+    "percentile": 4.23707943
+  },
+  {
+    "rank": 39072,
+    "percentile": 4.12437588
+  },
+  {
+    "rank": 39076,
+    "percentile": 4.01415033
+  },
+  {
+    "rank": 39079,
+    "percentile": 3.89860123
+  },
+  {
+    "rank": 39088,
+    "percentile": 3.55614266
+  },
+  {
+    "rank": 39090,
+    "percentile": 2.19605234
+  },
+  {
+    "rank": 50009,
+    "percentile": 57.93505687
+  },
+  {
+    "rank": 50012,
+    "percentile": 54.68174866
+  },
+  {
+    "rank": 50013,
+    "percentile": 54.41434267
+  },
+  {
+    "rank": 50018,
+    "percentile": 52.3641072
+  },
+  {
+    "rank": 50025,
+    "percentile": 49.18312059
+  },
+  {
+    "rank": 50031,
+    "percentile": 48.34205209
+  },
+  {
+    "rank": 50032,
+    "percentile": 47.92660417
+  },
+  {
+    "rank": 50041,
+    "percentile": 46.01592705
+  },
+  {
+    "rank": 50045,
+    "percentile": 45.03738695
+  },
+  {
+    "rank": 50055,
+    "percentile": 43.34892481
+  },
+  {
+    "rank": 50057,
+    "percentile": 42.95139617
+  },
+  {
+    "rank": 50080,
+    "percentile": 38.36919942
+  },
+  {
+    "rank": 50106,
+    "percentile": 32.94496953
+  },
+  {
+    "rank": 50113,
+    "percentile": 32.29318545
+  },
+  {
+    "rank": 50125,
+    "percentile": 31.30136458
+  },
+  {
+    "rank": 50127,
+    "percentile": 30.93603845
+  },
+  {
+    "rank": 50128,
+    "percentile": 30.72592553
+  },
+  {
+    "rank": 50142,
+    "percentile": 29.04446508
+  },
+  {
+    "rank": 50157,
+    "percentile": 27.66769611
+  },
+  {
+    "rank": 50158,
+    "percentile": 27.63157445
+  },
+  {
+    "rank": 50164,
+    "percentile": 27.25849667
+  },
+  {
+    "rank": 50168,
+    "percentile": 27.12729972
+  },
+  {
+    "rank": 50189,
+    "percentile": 25.63897869
+  },
+  {
+    "rank": 50192,
+    "percentile": 25.53206115
+  },
+  {
+    "rank": 50196,
+    "percentile": 25.18426229
+  },
+  {
+    "rank": 50197,
+    "percentile": 25.18360779
+  },
+  {
+    "rank": 50202,
+    "percentile": 24.90935281
+  },
+  {
+    "rank": 50204,
+    "percentile": 24.78771638
+  },
+  {
+    "rank": 50208,
+    "percentile": 23.86614648
+  },
+  {
+    "rank": 50209,
+    "percentile": 23.85833107
+  },
+  {
+    "rank": 50223,
+    "percentile": 23.32270548
+  },
+  {
+    "rank": 50225,
+    "percentile": 23.24824949
+  },
+  {
+    "rank": 50226,
+    "percentile": 23.23254291
+  },
+  {
+    "rank": 50230,
+    "percentile": 23.05732478
+  },
+  {
+    "rank": 50233,
+    "percentile": 22.87515975
+  },
+  {
+    "rank": 50234,
+    "percentile": 22.8107326
+  },
+  {
+    "rank": 50238,
+    "percentile": 22.55389252
+  },
+  {
+    "rank": 50250,
+    "percentile": 22.01504846
+  },
+  {
+    "rank": 50252,
+    "percentile": 22.00655062
+  },
+  {
+    "rank": 50261,
+    "percentile": 21.83160533
+  },
+  {
+    "rank": 50265,
+    "percentile": 21.44428622
+  },
+  {
+    "rank": 50266,
+    "percentile": 21.38554068
+  },
+  {
+    "rank": 50268,
+    "percentile": 21.26656036
+  },
+  {
+    "rank": 50278,
+    "percentile": 20.90328407
+  },
+  {
+    "rank": 50284,
+    "percentile": 20.50676806
+  },
+  {
+    "rank": 50302,
+    "percentile": 19.93089814
+  },
+  {
+    "rank": 50303,
+    "percentile": 19.82848474
+  },
+  {
+    "rank": 50304,
+    "percentile": 19.82565697
+  },
+  {
+    "rank": 50305,
+    "percentile": 19.79335345
+  },
+  {
+    "rank": 50307,
+    "percentile": 19.76299711
+  },
+  {
+    "rank": 50310,
+    "percentile": 19.60086191
+  },
+  {
+    "rank": 50325,
+    "percentile": 18.91338059
+  },
+  {
+    "rank": 50335,
+    "percentile": 18.42155241
+  },
+  {
+    "rank": 50339,
+    "percentile": 18.20072482
+  },
+  {
+    "rank": 50345,
+    "percentile": 18.03452221
+  },
+  {
+    "rank": 50348,
+    "percentile": 17.90782803
+  },
+  {
+    "rank": 50355,
+    "percentile": 17.5622992
+  },
+  {
+    "rank": 50358,
+    "percentile": 17.3514198
+  },
+  {
+    "rank": 50362,
+    "percentile": 17.26323824
+  },
+  {
+    "rank": 50363,
+    "percentile": 17.23131642
+  },
+  {
+    "rank": 50366,
+    "percentile": 17.10624664
+  },
+  {
+    "rank": 50375,
+    "percentile": 16.87942381
+  },
+  {
+    "rank": 50376,
+    "percentile": 16.84600732
+  },
+  {
+    "rank": 50377,
+    "percentile": 16.82050149
+  },
+  {
+    "rank": 50379,
+    "percentile": 16.79572005
+  },
+  {
+    "rank": 50385,
+    "percentile": 16.59805902
+  },
+  {
+    "rank": 50386,
+    "percentile": 16.56489945
+  },
+  {
+    "rank": 50388,
+    "percentile": 16.53131138
+  },
+  {
+    "rank": 50389,
+    "percentile": 16.53090955
+  },
+  {
+    "rank": 50391,
+    "percentile": 16.50106787
+  },
+  {
+    "rank": 50395,
+    "percentile": 16.21595704
+  },
+  {
+    "rank": 50396,
+    "percentile": 16.21439088
+  },
+  {
+    "rank": 50401,
+    "percentile": 16.11970265
+  },
+  {
+    "rank": 50407,
+    "percentile": 16.05406915
+  },
+  {
+    "rank": 50412,
+    "percentile": 15.88555828
+  },
+  {
+    "rank": 50414,
+    "percentile": 15.79154237
+  },
+  {
+    "rank": 50419,
+    "percentile": 15.5877383
+  },
+  {
+    "rank": 50421,
+    "percentile": 15.54577092
+  },
+  {
+    "rank": 50423,
+    "percentile": 15.50000679
+  },
+  {
+    "rank": 50428,
+    "percentile": 15.35980974
+  },
+  {
+    "rank": 50438,
+    "percentile": 15.17878729
+  },
+  {
+    "rank": 50439,
+    "percentile": 15.10375287
+  },
+  {
+    "rank": 50440,
+    "percentile": 15.08861116
+  },
+  {
+    "rank": 50447,
+    "percentile": 15.00403345
+  },
+  {
+    "rank": 50451,
+    "percentile": 14.92295523
+  },
+  {
+    "rank": 50454,
+    "percentile": 14.89248097
+  },
+  {
+    "rank": 50455,
+    "percentile": 14.87742187
+  },
+  {
+    "rank": 50467,
+    "percentile": 14.66206771
+  },
+  {
+    "rank": 50471,
+    "percentile": 14.62100452
+  },
+  {
+    "rank": 50472,
+    "percentile": 14.60843087
+  },
+  {
+    "rank": 50477,
+    "percentile": 14.51026097
+  },
+  {
+    "rank": 50484,
+    "percentile": 14.3449415
+  },
+  {
+    "rank": 50494,
+    "percentile": 14.13723506
+  },
+  {
+    "rank": 50496,
+    "percentile": 14.12134658
+  },
+  {
+    "rank": 50497,
+    "percentile": 14.1114321
+  },
+  {
+    "rank": 50499,
+    "percentile": 14.01952671
+  },
+  {
+    "rank": 50509,
+    "percentile": 13.79974341
+  },
+  {
+    "rank": 50511,
+    "percentile": 13.7661719
+  },
+  {
+    "rank": 50514,
+    "percentile": 13.71245678
+  },
+  {
+    "rank": 50515,
+    "percentile": 13.70138528
+  },
+  {
+    "rank": 50536,
+    "percentile": 13.1996112
+  },
+  {
+    "rank": 50537,
+    "percentile": 13.1910643
+  },
+  {
+    "rank": 50543,
+    "percentile": 13.10919677
+  },
+  {
+    "rank": 50559,
+    "percentile": 12.90331417
+  },
+  {
+    "rank": 50562,
+    "percentile": 12.81198951
+  },
+  {
+    "rank": 50563,
+    "percentile": 12.75386171
+  },
+  {
+    "rank": 50565,
+    "percentile": 12.74270692
+  },
+  {
+    "rank": 50568,
+    "percentile": 12.72655405
+  },
+  {
+    "rank": 50572,
+    "percentile": 12.62198793
+  },
+  {
+    "rank": 50573,
+    "percentile": 12.61041763
+  },
+  {
+    "rank": 50582,
+    "percentile": 12.46461164
+  },
+  {
+    "rank": 50584,
+    "percentile": 12.46461164
+  },
+  {
+    "rank": 50587,
+    "percentile": 12.42374822
+  },
+  {
+    "rank": 50589,
+    "percentile": 12.3424839
+  },
+  {
+    "rank": 50598,
+    "percentile": 12.18730101
+  },
+  {
+    "rank": 50602,
+    "percentile": 12.06791224
+  },
+  {
+    "rank": 50604,
+    "percentile": 11.98356597
+  },
+  {
+    "rank": 50605,
+    "percentile": 11.97407861
+  },
+  {
+    "rank": 50606,
+    "percentile": 11.96581621
+  },
+  {
+    "rank": 50608,
+    "percentile": 11.86400187
+  },
+  {
+    "rank": 50612,
+    "percentile": 11.83253971
+  },
+  {
+    "rank": 50616,
+    "percentile": 11.67913922
+  },
+  {
+    "rank": 50618,
+    "percentile": 11.66976147
+  },
+  {
+    "rank": 50624,
+    "percentile": 11.49860019
+  },
+  {
+    "rank": 50626,
+    "percentile": 11.44409125
+  },
+  {
+    "rank": 50639,
+    "percentile": 11.2996204
+  },
+  {
+    "rank": 50641,
+    "percentile": 11.22100914
+  },
+  {
+    "rank": 50651,
+    "percentile": 10.95166827
+  },
+  {
+    "rank": 50653,
+    "percentile": 10.90168231
+  },
+  {
+    "rank": 50654,
+    "percentile": 10.85810352
+  },
+  {
+    "rank": 50655,
+    "percentile": 10.84736898
+  },
+  {
+    "rank": 50656,
+    "percentile": 10.8425323
+  },
+  {
+    "rank": 50660,
+    "percentile": 10.80690374
+  },
+  {
+    "rank": 50663,
+    "percentile": 10.75947693
+  },
+  {
+    "rank": 50668,
+    "percentile": 10.69517416
+  },
+  {
+    "rank": 50670,
+    "percentile": 10.65774707
+  },
+  {
+    "rank": 50672,
+    "percentile": 10.62320456
+  },
+  {
+    "rank": 50673,
+    "percentile": 10.59677986
+  },
+  {
+    "rank": 50676,
+    "percentile": 10.55664208
+  },
+  {
+    "rank": 50680,
+    "percentile": 10.41411688
+  },
+  {
+    "rank": 50686,
+    "percentile": 10.34389691
+  },
+  {
+    "rank": 50695,
+    "percentile": 10.1567804
+  },
+  {
+    "rank": 50701,
+    "percentile": 10.11262913
+  },
+  {
+    "rank": 50702,
+    "percentile": 10.02416493
+  },
+  {
+    "rank": 50703,
+    "percentile": 10.01412124
+  },
+  {
+    "rank": 50705,
+    "percentile": 10.0025793
+  },
+  {
+    "rank": 50712,
+    "percentile": 9.91453044
+  },
+  {
+    "rank": 50716,
+    "percentile": 9.81870684
+  },
+  {
+    "rank": 50720,
+    "percentile": 9.69401086
+  },
+  {
+    "rank": 50721,
+    "percentile": 9.67794875
+  },
+  {
+    "rank": 50727,
+    "percentile": 9.60886253
+  },
+  {
+    "rank": 50731,
+    "percentile": 9.46529561
+  },
+  {
+    "rank": 50737,
+    "percentile": 9.39980441
+  },
+  {
+    "rank": 50739,
+    "percentile": 9.28896238
+  },
+  {
+    "rank": 50742,
+    "percentile": 9.22494852
+  },
+  {
+    "rank": 50748,
+    "percentile": 9.07519016
+  },
+  {
+    "rank": 50762,
+    "percentile": 8.75649992
+  },
+  {
+    "rank": 50763,
+    "percentile": 8.72767942
+  },
+  {
+    "rank": 50766,
+    "percentile": 8.58847952
+  },
+  {
+    "rank": 50767,
+    "percentile": 8.58847952
+  },
+  {
+    "rank": 50769,
+    "percentile": 8.58224937
+  },
+  {
+    "rank": 50770,
+    "percentile": 8.52377219
+  },
+  {
+    "rank": 50772,
+    "percentile": 8.50595698
+  },
+  {
+    "rank": 50776,
+    "percentile": 8.26379828
+  },
+  {
+    "rank": 50777,
+    "percentile": 8.26075954
+  },
+  {
+    "rank": 50779,
+    "percentile": 8.22286108
+  },
+  {
+    "rank": 50780,
+    "percentile": 8.18631653
+  },
+  {
+    "rank": 50782,
+    "percentile": 8.12452112
+  },
+  {
+    "rank": 50783,
+    "percentile": 8.12068719
+  },
+  {
+    "rank": 50786,
+    "percentile": 8.08128295
+  },
+  {
+    "rank": 50787,
+    "percentile": 8.05710471
+  },
+  {
+    "rank": 50789,
+    "percentile": 8.04789388
+  },
+  {
+    "rank": 50790,
+    "percentile": 8.04365737
+  },
+  {
+    "rank": 50791,
+    "percentile": 8.0217171
+  },
+  {
+    "rank": 50795,
+    "percentile": 7.9635347
+  },
+  {
+    "rank": 50797,
+    "percentile": 7.94276725
+  },
+  {
+    "rank": 50802,
+    "percentile": 7.73947835
+  },
+  {
+    "rank": 50808,
+    "percentile": 7.66459158
+  },
+  {
+    "rank": 50810,
+    "percentile": 7.61444482
+  },
+  {
+    "rank": 50812,
+    "percentile": 7.5562097
+  },
+  {
+    "rank": 50815,
+    "percentile": 7.5364608
+  },
+  {
+    "rank": 50816,
+    "percentile": 7.4745821
+  },
+  {
+    "rank": 50817,
+    "percentile": 7.45511235
+  },
+  {
+    "rank": 50819,
+    "percentile": 7.3979451
+  },
+  {
+    "rank": 50820,
+    "percentile": 7.39132526
+  },
+  {
+    "rank": 50821,
+    "percentile": 7.3753562
+  },
+  {
+    "rank": 50822,
+    "percentile": 7.30339398
+  },
+  {
+    "rank": 50826,
+    "percentile": 7.14561425
+  },
+  {
+    "rank": 50829,
+    "percentile": 7.10214481
+  },
+  {
+    "rank": 50832,
+    "percentile": 7.06528384
+  },
+  {
+    "rank": 50833,
+    "percentile": 7.03261142
+  },
+  {
+    "rank": 50834,
+    "percentile": 7.01292416
+  },
+  {
+    "rank": 50837,
+    "percentile": 6.88315896
+  },
+  {
+    "rank": 50840,
+    "percentile": 6.80788614
+  },
+  {
+    "rank": 50842,
+    "percentile": 6.8021541
+  },
+  {
+    "rank": 50843,
+    "percentile": 6.7833852
+  },
+  {
+    "rank": 50845,
+    "percentile": 6.72478357
+  },
+  {
+    "rank": 50846,
+    "percentile": 6.64072604
+  },
+  {
+    "rank": 50848,
+    "percentile": 6.62612302
+  },
+  {
+    "rank": 50858,
+    "percentile": 6.41486674
+  },
+  {
+    "rank": 50861,
+    "percentile": 6.28552733
+  },
+  {
+    "rank": 50864,
+    "percentile": 6.21385487
+  },
+  {
+    "rank": 50868,
+    "percentile": 6.10443764
+  },
+  {
+    "rank": 50869,
+    "percentile": 6.0982186
+  },
+  {
+    "rank": 50874,
+    "percentile": 6.05518921
+  },
+  {
+    "rank": 50875,
+    "percentile": 6.05518921
+  },
+  {
+    "rank": 50881,
+    "percentile": 5.9208394
+  },
+  {
+    "rank": 50882,
+    "percentile": 5.86695974
+  },
+  {
+    "rank": 50885,
+    "percentile": 5.80960945
+  },
+  {
+    "rank": 50889,
+    "percentile": 5.5750709
+  },
+  {
+    "rank": 50890,
+    "percentile": 5.52947606
+  },
+  {
+    "rank": 50892,
+    "percentile": 5.46479676
+  },
+  {
+    "rank": 50893,
+    "percentile": 5.42260082
+  },
+  {
+    "rank": 50894,
+    "percentile": 5.39080509
+  },
+  {
+    "rank": 50896,
+    "percentile": 5.37853208
+  },
+  {
+    "rank": 50902,
+    "percentile": 5.05802148
+  },
+  {
+    "rank": 50904,
+    "percentile": 5.02781881
+  },
+  {
+    "rank": 50908,
+    "percentile": 4.87582834
+  },
+  {
+    "rank": 50910,
+    "percentile": 4.83783098
+  },
+  {
+    "rank": 50912,
+    "percentile": 4.71780733
+  },
+  {
+    "rank": 50914,
+    "percentile": 4.61470166
+  },
+  {
+    "rank": 50916,
+    "percentile": 4.4660257
+  },
+  {
+    "rank": 50917,
+    "percentile": 4.31163349
+  },
+  {
+    "rank": 50918,
+    "percentile": 4.23707943
+  },
+  {
+    "rank": 50920,
+    "percentile": 3.75458341
+  }
+]
